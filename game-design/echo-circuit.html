@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Echo Circuit — game design document for a hybrid puzzle game about 20-second time loops, by Pratik Meshram.">
+  <title>Echo Circuit GDD | Pratik Meshram</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="gdd.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="site-header">
+    <nav>
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#skills">Skills</a>
+      <a href="../index.html#game-design">Game Design</a>
+      <a href="../index.html#youtube">YouTube</a>
+      <a href="../index.html#top">About</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+    <a class="header-cta" href="../index.html#contact">Let's talk <span>↗</span></a>
+  </header>
+
+  <main class="gdd-page">
+    <a class="gdd-back" href="../index.html#game-design">← BACK TO GAME DESIGN</a>
+    <div class="gdd-head">
+      <p class="eyebrow">CONCEPT GDD / 10-LEVEL VERTICAL SLICE</p>
+      <h1>Echo Circuit</h1>
+      <p class="gdd-sub">Hybrid Puzzle Game — Game Design Document</p>
+      <p class="gdd-kicker">Puzzle + Stealth + Action + Time Loop Coordination</p>
+      <figure class="gdd-figure"><button type="button" aria-label="Enlarge image: Gameplay mockup: three Echoes operate a pressure plate, energy cell and wheel while the player heads for the exit"><img src="../assets/images/game-design/echo-circuit/gameplay-mockup.webp" width="1402" height="1122" alt="Gameplay mockup: three Echoes operate a pressure plate, energy cell and wheel while the player heads for the exit"></button></figure>
+      <p class="gdd-goal">Design goal: turn repeated 20-second timelines into a synchronized team of past selves.</p>
+    </div>
+
+    <div class="gdd-layout">
+      <details class="gdd-toc" open>
+        <summary>CONTENTS</summary>
+        <ol>
+          <li><a href="#concept"><span>1</span>Concept</a></li>
+          <li><a href="#pillars"><span>2</span>Design Pillars</a></li>
+          <li><a href="#rules"><span>3</span>Core Rules</a></li>
+          <li><a href="#controls"><span>4</span>Controls / UI-UX</a></li>
+          <li><a href="#mechanics"><span>5</span>Primary Mechanics</a></li>
+          <li><a href="#features"><span>6</span>Gameplay Features</a></li>
+          <li><a href="#levels"><span>7</span>Level Progression</a></li>
+          <li><a href="#sketches"><span>8</span>Level Sketches</a></li>
+          <li><a href="#scoring"><span>9</span>Scoring &amp; Replayability</a></li>
+          <li><a href="#art"><span>10</span>Art Direction</a></li>
+          <li><a href="#narrative"><span>11</span>Narrative Story</a></li>
+          <li><a href="#monetization"><span>12</span>Monetization</a></li>
+        </ol>
+      </details>
+      <div class="gdd-body">
+      <section id="concept">
+        <h2><span>01</span>Concept</h2>
+        <p>Echo Circuit is a single-player hybrid puzzle game in which the player repeatedly lives the same short time window. Each cycle can last up to 20 seconds, but the player can end it early once they have completed the actions they want to record. When the cycle ends, the world resets to its initial state, but the player's previous actions return as a translucent Echo that repeats those actions exactly. If a cycle is ended early, the Echo maintains its final valid state for the remaining time. By stacking cycles, the player builds a synchronized team made entirely of past versions of themselves.</p>
+        <p>The central fantasy is not simply rewinding time. It is orchestrating a machine made from your own past decisions. One Echo can hold a pressure plate, another can transport an energy cell, another can distract a security drone, while the current player uses the opening they collectively create.</p>
+        <div class="gdd-pitch"><p><strong>Elevator Pitch:</strong> Solve compact 2–5 minute puzzle-action rooms by recording up to 20-second versions of yourself, then coordinate those Echoes across repeated loops until the room becomes a perfectly synchronized performance.</p></div>
+        <div class="gdd-table"><table><thead><tr><th>Field</th><th>Design</th></tr></thead><tbody><tr><td>Genre</td><td>Hybrid Puzzle / Stealth / Light Action / Time Manipulation</td></tr><tr><td>Perspective</td><td>Top Down 3D/2D; fixed camera in compact rooms</td></tr><tr><td>Target Platforms</td><td>Mobile/PC</td></tr><tr><td>Session Length</td><td>2–5 minutes per level in the 10-level vertical slice</td></tr><tr><td>Audience</td><td>Puzzle players, indie players, speedrunners, players who enjoy systemic problem solving</td></tr><tr><td>Business Model</td><td>Free-to-Play with rewarded ads and in-app purchases for optional hints, extra Circuit time, premium gadgets &amp; boosters.</td></tr></tbody></table></div>
+      </section>
+      <section id="pillars">
+        <h2><span>02</span>Design Pillars</h2>
+        <ul><li><strong>1. One Rule, Many Consequences</strong> — The Echo system is the foundation of every puzzle. New mechanics expand how Echoes can be used rather than replacing the core mechanic.</li><li><strong>2. Readable Synchronization</strong> — Players should always be able to understand what each Echo is doing, where it is going, and when its actions will occur.</li><li><strong>3. Plan → Perform → Perfect</strong> — Players observe and plan, execute actions across multiple Circuits, then experience the satisfaction of watching the complete synchronized solution unfold.</li><li><strong>4. Hybrid Pressure</strong> — Stealth, moving obstacles, enemies, and environmental hazards create urgency while keeping strategic puzzle-solving at the center of the experience.</li><li><strong>5. Short Rooms, Deep Solutions</strong> — Each level is designed for a 2–5 minute mobile session, with quick restarts, minimal downtime, and increasing strategic depth.</li></ul>
+      </section>
+      <section id="rules">
+        <h2><span>03</span>Core Rules</h2>
+        <figure class="gdd-figure"><button type="button" aria-label="Enlarge image: Echo timeline diagram showing three Echoes and the current player acting across a 20-second loop"><img src="../assets/images/game-design/echo-circuit/echo-timeline.webp" width="1402" height="1122" alt="Echo timeline diagram showing three Echoes and the current player acting across a 20-second loop" loading="lazy"></button></figure>
+        <h3>3.1 20-Second Circuit</h3>
+        <p>Each room runs on a maximum 20-second Circuit. The player moves and interacts while their actions are recorded. The player can wait for the timer to finish or use Set Echo to end the Circuit early. When the Circuit ends:</p>
+        <p class="gdd-flow"><span>Record Actions</span><span>Create Echo</span><span>Reset Room</span><span>Start Next Circuit</span></p>
+        <p>If ended early, the Echo stays in its final valid state until the 20-second timeline ends.</p>
+        <h3>3.2 Echo Replay</h3>
+        <p>Each Echo repeats the player's recorded movement and interactions exactly. Echoes can hold switches, carry objects, activate mechanisms, distract security, and perform other recorded actions. Multiple Echoes can work together with the current player.</p>
+        <h3>3.3 World Reset</h3>
+        <p>At the beginning of every Circuit, the room and puzzle objects return to their starting state. All saved Echoes then begin replaying their actions from the start. Puzzle systems remain predictable, so the same actions always produce the same result.</p>
+        <h3>3.4 Echo Management</h3>
+        <p>Players can keep, delete, or re-record Echoes to improve their solution. Each level has a recommended Echo count, encouraging players to find efficient solutions.</p>
+        <h3>3.5 Core Gameplay Loop</h3>
+        <p>The player gradually builds the solution across repeated Circuits:</p>
+        <p class="gdd-flow"><span>Observe</span><span>Plan</span><span>Record</span><span>Set Echo</span><span>Reset</span><span>Echo Replays</span><span>Perform New Role</span><span>Stack Echoes</span><span>Reach Exit</span></p>
+        <p>Each Circuit adds another part to the solution until the player and their Echoes complete the room together.</p>
+      </section>
+      <section id="controls">
+        <h2><span>04</span>Controls / UI-UX</h2>
+        <figure class="gdd-figure gdd-narrow"><button type="button" aria-label="Enlarge image: Echo Circuit mobile controls mockup with joystick, Interact, Set Echo, Restart and Reset buttons"><img src="../assets/images/game-design/echo-circuit/controls.webp" width="1181" height="1331" alt="Echo Circuit mobile controls mockup with joystick, Interact, Set Echo, Restart and Reset buttons" loading="lazy"></button></figure>
+        <ul><li><strong>Circuit Timer:</strong> Top-left timer displays <strong>20.0 → 0.0 seconds</strong> and remains visible throughout the Circuit.</li><li><strong>Echo Counter:</strong> Small indicator shows the number of active Echoes in the current puzzle.</li><li><strong>Player &amp; Echo Readability:</strong> Current player appears solid, while Echoes appear translucent/holographic for easy identification.</li><li><strong>Mobile Controls:</strong> Virtual joystick on the bottom-left; <strong>Interact</strong> and <strong>Set Echo</strong> buttons on the bottom-right.</li><li><strong>Interaction Feedback:</strong> Nearby usable objects highlight or pulse when they can be interacted with.</li><li><strong>Circuit Controls:</strong> <strong>Restart Circuit</strong> and <strong>Reset Level</strong> remain easily accessible at the top-right.</li><li><strong>Quick Reset Feedback:</strong> Laser hits, drone detection, or other failures instantly restart the current Circuit while preserving existing Echoes.</li><li><strong>Accessibility:</strong> Reduced flashing, high-contrast hazards, optional Echo path trails, and hold/toggle interaction options.</li></ul>
+      </section>
+      <section id="mechanics">
+        <h2><span>05</span>Primary Mechanics</h2>
+        <div class="gdd-table"><table class="gdd-mechanics"><thead><tr><th>Mechanic</th><th>Rule</th><th>Puzzle Purpose</th></tr></thead><tbody><tr><td>Temporal Echo</td><td>Player actions are recorded each Circuit and replayed by Echoes in following Circuits. Multiple Echoes can exist together.</td><td>Core mechanic for cooperating with past versions of yourself.</td></tr><tr><td>Set Echo</td><td>Ends the recording early, saves the Echo, resets the room and starts a new 20-second Circuit. The Echo holds its final valid state for the remaining time.</td><td>Keeps puzzle attempts fast and removes unnecessary waiting.</td></tr><tr><td>Contextual Interaction</td><td>One Interact button handles Pick Up, Place, Activate, Use and Hold actions.</td><td>Keeps mobile controls simple.</td></tr><tr><td>Circuit Reset</td><td>Each new Circuit resets the environment while all saved Echoes replay from the beginning.</td><td>Makes puzzles predictable and allows solutions to be built layer by layer.</td></tr><tr><td>Pressure Plate / Switch</td><td>Activated while a player or Echo stands on or operates it.</td><td>Creates simple positioning and timing roles for Echoes.</td></tr><tr><td>Energy Cell</td><td>Portable object that can be carried and placed into power devices.</td><td>Adds object transport and route planning.</td></tr><tr><td>Moving Platform</td><td>Moves on a fixed cycle or when activated by another mechanism.</td><td>Combines timing with traversal.</td></tr><tr><td>Laser Gate</td><td>Blocks routes and can be temporarily disabled. Contact restarts the current Circuit.</td><td>Creates hazards and timing windows.</td></tr><tr><td>Magnetic Block</td><td>Heavy object requiring two synchronized actors to move or activate.</td><td>Introduces direct multi-Echo cooperation.</td></tr><tr><td>Security Systems</td><td>Cameras and drones detect both the player and Echoes. Echoes can intentionally distract them.</td><td>Adds stealth and enemy manipulation.</td></tr></tbody></table></div>
+      </section>
+      <section id="features">
+        <h2><span>06</span>Five Unique Gameplay Features</h2>
+        <figure class="gdd-figure gdd-narrow"><button type="button" aria-label="Enlarge image: Rough gameplay mockup: an Echo distracts a drone while the current player crosses the security route"><img src="../assets/images/game-design/echo-circuit/rough-mockup.webp" width="1005" height="649" alt="Rough gameplay mockup: an Echo distracts a drone while the current player crosses the security route" loading="lazy"></button><figcaption>Rough mockup</figcaption></figure>
+        <h3>6.1 Temporal Echo – Build Your Own Team</h3>
+        <p>Every Circuit creates an Echo that repeats the player’s actions. By stacking Echoes, the player builds a team of their past selves to solve the puzzle.</p>
+        <h3>6.2 Set Echo</h3>
+        <p>Players can end a Circuit before 20 seconds using Set Echo. The recorded actions are saved immediately, allowing faster puzzle solving without unnecessary waiting.</p>
+        <h3>6.3 Synchronization Chains</h3>
+        <p>Echoes can create actions for each other. One Echo may open a path, another uses that path to activate a switch, and the current player completes the final step.</p>
+        <h3>6.4 Echo Distraction</h3>
+        <p>Cameras and drones detect Echoes like the current player. Players can intentionally use an Echo to distract security and create a safe route.</p>
+        <h3>6.5 Assist &amp; Mastery</h3>
+        <p>Players can use optional hints, extra time, gadgets, or an additional Echo when stuck. Efficient solutions using fewer assists and the recommended Echo count earn better mastery ratings.</p>
+      </section>
+      <section id="levels">
+        <h2><span>07</span>Level Progression — 10-Level Vertical Slice</h2>
+        <p>The 10-level progression introduces Echo Circuit’s mechanics gradually, moving from basic Echo cooperation to timing, stealth, synchronization chains, and multi-Echo mastery. Each level targets approximately 2–5 minutes.</p>
+        <article class="gdd-level"><div><h3><span>LEVEL 1</span>First Echo</h3><dl class="gdd-meta"><div><dt>Difficulty</dt><dd class="easy">Easy</dd></div><div><dt>Mechanic</dt><dd>Pressure Plate</dd></div><div><dt>Echoes</dt><dd>1</dd></div><div><dt>Target</dt><dd>2 min</dd></div></dl><p>Player records Echo 1 moving onto the pressure plate. Echo 1 stays on the plate and keeps the door open while the current player moves directly to the exit.</p></div><figure class="gdd-figure"><button type="button" aria-label="Enlarge image: Notebook sketch of Level 1, First Echo"><img src="../assets/images/game-design/echo-circuit/level-01-sketch.webp" width="1000" height="716" alt="Notebook sketch of Level 1, First Echo" loading="lazy"></button></figure></article>
+        <article class="gdd-level"><div><h3><span>LEVEL 2</span>Power Delivery</h3><dl class="gdd-meta"><div><dt>Difficulty</dt><dd class="easy">Easy</dd></div><div><dt>Mechanic</dt><dd>Energy Cell</dd></div><div><dt>Echoes</dt><dd>2</dd></div><div><dt>Target</dt><dd>2–3 min</dd></div></dl><p>Echo 1 picks up the Energy Cell and carries it to the Power Socket. Once power is restored, Echo 2 activates the powered mechanism. The current player then moves through the opened path to the exit.</p></div><figure class="gdd-figure"><button type="button" aria-label="Enlarge image: Notebook sketch of Level 2, Power Delivery"><img src="../assets/images/game-design/echo-circuit/level-02-sketch.webp" width="1000" height="716" alt="Notebook sketch of Level 2, Power Delivery" loading="lazy"></button></figure></article>
+        <article class="gdd-level"><div><h3><span>LEVEL 3</span>Two Jobs</h3><dl class="gdd-meta"><div><dt>Difficulty</dt><dd class="easy">Easy</dd></div><div><dt>Mechanic</dt><dd>Pressure Plate + Switch</dd></div><div><dt>Echoes</dt><dd>2</dd></div><div><dt>Target</dt><dd>2–3 min</dd></div></dl><p>Echo 1 holds the pressure plate to open the first path. Echo 2 moves through the opened path and activates the next switch. The current player then follows the opened route to the exit.</p></div><figure class="gdd-figure"><button type="button" aria-label="Enlarge image: Notebook sketch of Level 3, Two Jobs"><img src="../assets/images/game-design/echo-circuit/level-03-sketch.webp" width="1000" height="1334" alt="Notebook sketch of Level 3, Two Jobs" loading="lazy"></button></figure></article>
+        <article class="gdd-level"><div><h3><span>LEVEL 4</span>Moving Platform</h3><dl class="gdd-meta"><div><dt>Difficulty</dt><dd class="medium">Medium</dd></div><div><dt>Mechanic</dt><dd>Pressure Plate + Moving Platform</dd></div><div><dt>Echoes</dt><dd>2</dd></div><div><dt>Target</dt><dd>3 min</dd></div></dl><p>Echo 1 stands on the pressure plate to activate the moving platform. Echo 2 uses the platform to reach the switch on the opposite side. Once the switch is activated, the current player gets a clear route to the exit.</p></div><figure class="gdd-figure"><button type="button" aria-label="Enlarge image: Notebook sketch of Level 4, Moving Platform"><img src="../assets/images/game-design/echo-circuit/level-04-sketch.webp" width="1000" height="1334" alt="Notebook sketch of Level 4, Moving Platform" loading="lazy"></button></figure></article>
+        <article class="gdd-level"><div><h3><span>LEVEL 5</span>Red Line</h3><dl class="gdd-meta"><div><dt>Difficulty</dt><dd class="medium">Medium</dd></div><div><dt>Mechanic</dt><dd>Laser Gate</dd></div><div><dt>Echoes</dt><dd>2</dd></div><div><dt>Target</dt><dd>3 min</dd></div></dl><p>Echo 1 moves to the Laser Switch and holds it, disabling the laser. Echo 2 crosses the disabled laser and activates the next switch. The current player then crosses the safe path and reaches the exit.</p></div><figure class="gdd-figure"><button type="button" aria-label="Enlarge image: Notebook sketch of Level 5, Red Line"><img src="../assets/images/game-design/echo-circuit/level-05-sketch.webp" width="1000" height="1334" alt="Notebook sketch of Level 5, Red Line" loading="lazy"></button></figure></article>
+        <article class="gdd-level"><div><h3><span>LEVEL 6</span>Eyes On Me</h3><dl class="gdd-meta"><div><dt>Difficulty</dt><dd class="medium">Medium</dd></div><div><dt>Mechanic</dt><dd>Security Camera + Platform</dd></div><div><dt>Echoes</dt><dd>2</dd></div><div><dt>Target</dt><dd>3–4 min</dd></div></dl><p>Echo 1 enters the camera’s vision and pulls its attention away from the main route. This creates a safe opening for the next action. Echo 2 activates the required mechanism while the current player uses the safe route to reach the exit.</p></div><figure class="gdd-figure"><button type="button" aria-label="Enlarge image: Notebook sketch of Level 6, Eyes On Me"><img src="../assets/images/game-design/echo-circuit/level-06-sketch.webp" width="1000" height="1334" alt="Notebook sketch of Level 6, Eyes On Me" loading="lazy"></button></figure></article>
+        <article class="gdd-level no-sketch"><div><h3><span>LEVEL 7</span>The Distraction</h3><dl class="gdd-meta"><div><dt>Difficulty</dt><dd class="medium">Medium</dd></div><div><dt>Mechanic</dt><dd>Security Drone + Laser</dd></div><div><dt>Echoes</dt><dd>2</dd></div><div><dt>Target</dt><dd>3–4 min</dd></div></dl><p>Echo 1 attracts the security drone and pulls it away from the main route. Echo 2 reaches the Laser Switch and keeps the laser disabled. The current player crosses the laser, activates the door, and reaches the exit.</p></div></article>
+        <article class="gdd-level"><div><h3><span>LEVEL 8</span>Heavy Duty</h3><dl class="gdd-meta"><div><dt>Difficulty</dt><dd class="hard">Hard</dd></div><div><dt>Mechanic</dt><dd>Magnetic Block</dd></div><div><dt>Echoes</dt><dd>2–3</dd></div><div><dt>Target</dt><dd>4 min</dd></div></dl><p>Two Echoes work together on the magnetic mechanism to pull or move the heavy block out of the path. Once the obstacle has moved, the current player uses the newly opened route and reaches the exit.</p></div><figure class="gdd-figure"><button type="button" aria-label="Enlarge image: Notebook sketch of Level 8, Heavy Duty"><img src="../assets/images/game-design/echo-circuit/level-08-sketch.webp" width="1000" height="1334" alt="Notebook sketch of Level 8, Heavy Duty" loading="lazy"></button></figure></article>
+        <article class="gdd-level"><div><h3><span>LEVEL 9</span>Chain Reaction</h3><dl class="gdd-meta"><div><dt>Difficulty</dt><dd class="hard">Hard</dd></div><div><dt>Mechanic</dt><dd>Pressure Plate + Power + Bridge + Door</dd></div><div><dt>Echoes</dt><dd>3</dd></div><div><dt>Target</dt><dd>4–5 min</dd></div></dl><p>Echo 1 activates the first switch. Echo 2 holds the pressure plate to keep the required mechanism active. Echo 3 powers the next section using the Energy Cell/Power system. These actions activate the bridge and open the final route. The current player follows the completed path to the exit.</p></div><figure class="gdd-figure"><button type="button" aria-label="Enlarge image: Notebook sketch of Level 9, Chain Reaction"><img src="../assets/images/game-design/echo-circuit/level-09-sketch.webp" width="1000" height="1334" alt="Notebook sketch of Level 9, Chain Reaction" loading="lazy"></button></figure></article>
+        <article class="gdd-level no-sketch"><div><h3><span>LEVEL 10</span>Perfect Circuit</h3><dl class="gdd-meta"><div><dt>Difficulty</dt><dd class="hard">Hard</dd></div><div><dt>Mechanic</dt><dd>Combined Mechanics</dd></div><div><dt>Echoes</dt><dd>4–5</dd></div><div><dt>Target</dt><dd>5 min</dd></div></dl><p>The final level combines the mechanics learned in previous rooms. Different Echoes handle power, switches, hazards, moving objects and security while the current player moves through the route created by them. All Echo actions must work together for the player to reach the final exit.</p></div></article>
+        <h3>Learning Curve</h3>
+        <div class="gdd-table"><table><thead><tr><th>Levels</th><th>Player Learning</th></tr></thead><tbody><tr><td>Levels 1–3</td><td>Movement → Interact → Set Echo → Echo cooperation → Objects</td></tr><tr><td>Levels 4–5</td><td>Timing → Moving systems → Environmental hazards</td></tr><tr><td>Levels 6–7</td><td>Stealth → Security manipulation → Echo distraction</td></tr><tr><td>Levels 8–9</td><td>Multi-Echo cooperation → Synchronization chains</td></tr><tr><td>Level 10</td><td>Mastery → Orchestrate the entire room</td></tr></tbody></table></div>
+      </section>
+      <section id="sketches">
+        <h2><span>08</span>Detailed Level Sketches</h2>
+        <h3>Level 3</h3><figure class="gdd-figure"><button type="button" aria-label="Enlarge image: Detailed layout of Level 3, Two Jobs, with step-by-step Echo solution"><img src="../assets/images/game-design/echo-circuit/level-03-detail.webp" width="1402" height="1122" alt="Detailed layout of Level 3, Two Jobs, with step-by-step Echo solution" loading="lazy"></button></figure>
+        <h3>Level 6</h3><figure class="gdd-figure"><button type="button" aria-label="Enlarge image: Detailed layout of Level 6, Eyes On Me, with step-by-step Echo solution"><img src="../assets/images/game-design/echo-circuit/level-06-detail.webp" width="1402" height="1122" alt="Detailed layout of Level 6, Eyes On Me, with step-by-step Echo solution" loading="lazy"></button></figure>
+        <h3>Level 9</h3><figure class="gdd-figure"><button type="button" aria-label="Enlarge image: Detailed layout of Level 9, Chain Reaction, with step-by-step Echo solution"><img src="../assets/images/game-design/echo-circuit/level-09-detail.webp" width="1402" height="1122" alt="Detailed layout of Level 9, Chain Reaction, with step-by-step Echo solution" loading="lazy"></button></figure>
+      </section>
+      <section id="scoring">
+        <h2><span>09</span>Scoring &amp; Replayability</h2>
+        <p>Completion is the primary goal. Optional mastery provides replayability without blocking progression.</p>
+        <div class="gdd-table"><table><thead><tr><th>Rating</th><th>Example Requirement</th></tr></thead><tbody><tr><td>Complete</td><td>Reach the exit by any valid solution.</td></tr><tr><td>Silver Circuit</td><td>Complete within the recommended Echo budget.</td></tr><tr><td>Gold Circuit</td><td>Recommended Echo budget + no assist + optional time/interaction target.</td></tr><tr><td>Memory Fragment</td><td>Optional collectible requiring a more elegant or risky route.</td></tr></tbody></table></div>
+      </section>
+      <section id="art">
+        <h2><span>10</span>Art Direction</h2>
+        <p><strong>Echo Circuit</strong> will use a <strong>clean, colorful, hybrid-casual 3D art style</strong> designed specifically for mobile and viewed from a fixed <strong>top-down perspective</strong>.</p>
+        <figure class="gdd-figure"><button type="button" aria-label="Enlarge image: Echo Circuit art direction mockup: a top-down sci-fi facility room with drone, laser gate, Echoes and exit"><img src="../assets/images/game-design/echo-circuit/art-direction.webp" width="1536" height="1024" alt="Echo Circuit art direction mockup: a top-down sci-fi facility room with drone, laser gate, Echoes and exit" loading="lazy"></button></figure>
+        <p>Environments will use <strong>simple geometry, soft lighting, clean floors, chunky props, and strong color coding</strong> so players can immediately identify important puzzle elements without visual clutter.</p>
+        <ul><li><strong>Current Player:</strong> Solid, colorful and clearly visible.</li><li><strong>Echoes:</strong> Translucent/holographic versions of the player with a subtle glow.</li><li><strong>Interactive Objects:</strong> Bright and easily recognizable switches, pressure plates, Energy Cells and door controls.</li><li><strong>Hazards:</strong> Strong visual contrast — red lasers, clear drone vision cones and warning indicators.</li><li><strong>Environment:</strong> Simple sci-fi facility rooms with readable walls, corridors and puzzle zones.</li><li><strong>Animation:</strong> Short, exaggerated and responsive animations suitable for a hybrid-casual mobile game.</li></ul>
+        <p>The goal is to make every room understandable <strong>within a few seconds of looking at it</strong>, while still keeping the game visually appealing and satisfying.</p>
+        <h3>Visual References</h3>
+        <p>The closest visual direction should come from <strong>mobile top-down/hybrid-casual games</strong>, rather than realistic sci-fi games.</p>
+        <div class="gdd-refs"><div><figure class="gdd-figure"><button type="button" aria-label="Enlarge image: Stealth Master reference screenshot"><img src="../assets/images/game-design/echo-circuit/ref-stealth-master.webp" width="384" height="307" alt="Stealth Master reference screenshot" loading="lazy"></button></figure><p><strong>Stealth Master</strong> — Reference for colorful, simplified 3D environments, readable top-down characters, enemy vision areas and mobile-friendly presentation.</p></div><div><figure class="gdd-figure"><button type="button" aria-label="Enlarge image: Robbery Bob reference screenshot"><img src="../assets/images/game-design/echo-circuit/ref-robbery-bob.webp" width="1024" height="768" alt="Robbery Bob reference screenshot" loading="lazy"></button></figure><p><strong>Robbery Bob</strong> — Reference for top-down stealth readability, simple room layouts, patrol threats and immediately understandable environmental boundaries.</p></div><div><figure class="gdd-figure"><button type="button" aria-label="Enlarge image: Monument Valley reference screenshot"><img src="../assets/images/game-design/echo-circuit/ref-monument-valley.webp" width="474" height="379" alt="Monument Valley reference screenshot" loading="lazy"></button></figure><p><strong>Monument Valley</strong> — Reference for clean geometry, controlled color palettes and making puzzle-critical architecture visually distinct from background detail.</p></div></div>
+        <p>These games are <strong>visual and readability references only</strong>. Echo Circuit's Echo system, sci-fi setting, characters and environmental design will have their own visual identity.</p>
+      </section>
+      <section id="narrative">
+        <h2><span>11</span>Narrative Story</h2>
+        <p>The player awakens inside a failed experimental facility built around the Echo Circuit, a machine that records short causal windows. The facility is locked in a repeating emergency state. Each sector teaches the player to exploit the same system that caused the accident. Memory Fragments gradually reveal why the Circuit was created and why multiple recorded selves can persist.</p>
+        <p>Narrative remains secondary to gameplay. Story is delivered during traversal, through environmental details and optional fragments so puzzle pacing is not interrupted.</p>
+      </section>
+      <section id="monetization">
+        <h2><span>12</span>Monetization</h2>
+        <p><strong>Echo Circuit</strong> uses a <strong>Free-to-Play hybrid monetization model</strong> combining rewarded ads and optional in-app purchases. Monetization focuses on helping players overcome difficult puzzles, while the complete game remains playable without payment.</p>
+        <ul><li><strong>Rewarded Hints:</strong> Watch an ad or spend premium currency to reveal the next useful action or puzzle objective.</li><li><strong>Extra Circuit Time:</strong> Players can temporarily extend the standard <strong>20-second Circuit</strong> when additional execution time is needed.</li><li><strong>Assist Gadgets:</strong> Optional tools such as <strong>EMP Pulse, Time Freeze, or hazard disable</strong> can be earned, purchased, or obtained through rewarded ads.</li><li><strong>Extra Echo:</strong> Difficult levels may allow players to temporarily use one additional Echo beyond the recommended limit.</li><li><strong>Continue / Retry:</strong> Rewarded ads can provide a convenient recovery or additional assistance after repeated failures.</li><li><strong>Premium Currency:</strong> Used to purchase hints, gadgets, extra-time boosts, and other optional assists.</li><li><strong>Cosmetics:</strong> Character skins, Echo effects, trails, and visual themes provide non-gameplay purchases.</li><li><strong>Ad-Free Purchase:</strong> Players can permanently remove non-rewarded advertising while keeping rewarded ads optional.</li></ul>
+      </section>
+      </div>
+    </div>
+  </main>
+
+  <dialog class="gdd-zoom" aria-label="Enlarged image"><img src="data:," alt=""><button type="button">CLOSE ✕</button></dialog>
+  <script src="gdd.js"></script>
+</body>
+</html>

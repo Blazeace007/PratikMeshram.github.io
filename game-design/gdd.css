@@ -1,0 +1,103 @@
+/* Game design document layout, shared by the full-document Game Design pages. */
+.gdd-page{max-width:1240px;margin:auto;padding:122px 4vw 110px}
+.gdd-back{display:inline-block;color:#8a8a85;font:700 11px "Space Grotesk",sans-serif;letter-spacing:.15em;margin-bottom:30px}
+.gdd-back:hover{color:var(--accent)}
+.gdd-page a:focus-visible,.gdd-page button:focus-visible,.gdd-page summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+.gdd-head{padding-bottom:46px;border-bottom:1px solid var(--line)}
+.gdd-head .eyebrow{margin-bottom:16px}
+.gdd-head h1{font-size:clamp(48px,8vw,112px);line-height:.88}
+.gdd-sub{margin:24px 0 0;color:#d6d6d0;font:500 clamp(18px,2vw,24px)/1.4 "Space Grotesk",sans-serif}
+.gdd-kicker{margin:8px 0 0;color:#8a8a85;font-size:15px;line-height:1.7}
+.gdd-head .gdd-figure{margin:36px 0 0}
+.gdd-goal{margin:22px 0 0;color:var(--accent);font:500 17px/1.5 "Space Grotesk",sans-serif}
+
+.gdd-layout{display:grid;grid-template-columns:210px minmax(0,1fr);gap:64px;margin-top:54px}
+.gdd-toc{position:sticky;top:112px;align-self:start;max-height:calc(100vh - 140px);overflow-y:auto}
+.gdd-toc summary{display:none;list-style:none}
+.gdd-toc summary::-webkit-details-marker{display:none}
+.gdd-toc ol{list-style:none;margin:0;padding:0;border-left:1px solid var(--line)}
+.gdd-toc a{display:flex;gap:10px;padding:7px 0 7px 16px;margin-left:-1px;border-left:1px solid transparent;color:#8a8a85;font-size:13px;line-height:1.4;transition:color .2s}
+.gdd-toc a span{color:#666;font-family:"Space Grotesk",sans-serif;min-width:18px}
+.gdd-toc a:hover{color:#eee}
+.gdd-toc a[aria-current]{color:#eee;border-left-color:var(--accent)}
+.gdd-toc a[aria-current] span{color:var(--accent)}
+
+.gdd-body{color:#b4b4ae;font-size:16px;line-height:1.75}
+.gdd-body>section{scroll-margin-top:108px}
+.gdd-body>section+section{margin-top:72px;padding-top:56px;border-top:1px solid var(--line)}
+.gdd-body h2{color:var(--text);font-size:clamp(32px,3.6vw,48px);line-height:1;margin-bottom:26px}
+.gdd-body h2 span{display:block;margin-bottom:12px;color:var(--accent);font-size:13px;letter-spacing:.1em}
+.gdd-body h3{margin:38px 0 10px;color:#eee;font-size:22px;line-height:1.2;letter-spacing:-.03em}
+.gdd-body p{max-width:72ch;margin:0 0 16px}
+.gdd-body strong{color:#eee;font-weight:600}
+.gdd-body ul{max-width:76ch;margin:22px 0;padding:0;list-style:none;border-top:1px solid var(--line)}
+.gdd-body ul li{padding:13px 0;border-bottom:1px solid var(--line)}
+
+.gdd-pitch{margin:26px 0;padding:4px 0 4px 22px;border-left:2px solid var(--accent)}
+.gdd-body .gdd-pitch p{margin:0;color:#e2e2dc;font-size:18px}
+
+.gdd-table{overflow-x:auto;margin:28px 0}
+.gdd-table table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.6}
+.gdd-table th{padding:11px 16px 11px 0;color:#8a8a85;font:700 11px "Space Grotesk",sans-serif;letter-spacing:.12em;text-align:left;text-transform:uppercase;border-bottom:1px solid #444}
+.gdd-table td{padding:14px 16px 14px 0;vertical-align:top;border-bottom:1px solid var(--line)}
+.gdd-table td:first-child{color:#eee;font-weight:600}
+.gdd-table th:last-child,.gdd-table td:last-child{padding-right:0}
+
+.gdd-flow{display:flex;flex-wrap:wrap;gap:8px 0;margin:18px 0 22px;padding:0}
+.gdd-flow span{display:inline-flex;align-items:center;color:#eee;font:600 14px "Space Grotesk",sans-serif}
+.gdd-flow span:not(:last-child):after{content:"→";margin:0 12px;color:var(--accent)}
+
+.gdd-figure{margin:28px 0}
+.gdd-figure button{display:block;width:100%;padding:0;border:1px solid var(--line);background:#111;cursor:zoom-in;transition:border-color .2s}
+.gdd-figure button:hover{border-color:#666}
+.gdd-figure img{display:block;width:100%;height:auto}
+.gdd-figure figcaption{margin-top:9px;color:#8a8a85;font-size:13px}
+.gdd-narrow{max-width:640px}
+
+.gdd-level{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:34px;align-items:start;padding:32px 0;border-top:1px solid var(--line)}
+.gdd-level.no-sketch{grid-template-columns:minmax(0,1fr)}
+.gdd-level h3{margin:0 0 16px}
+.gdd-level h3 span{display:block;margin-bottom:7px;color:var(--accent);font-size:12px;letter-spacing:.1em}
+.gdd-level p{margin:0}
+.gdd-level .gdd-figure{margin:0}
+.gdd-meta{display:flex;flex-wrap:wrap;gap:8px 28px;margin:0 0 16px}
+.gdd-meta dt{color:#8a8a85;font-size:12px;line-height:1.5}
+.gdd-meta dd{margin:0;color:#eee;font-size:15px;font-weight:600;line-height:1.5}
+.gdd-meta .easy{color:#7be08a}.gdd-meta .medium{color:#f5c04f}.gdd-meta .hard{color:#ff7a66}
+
+.gdd-refs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:28px 0}
+.gdd-refs .gdd-figure{margin:0 0 14px}
+.gdd-refs .gdd-figure img{aspect-ratio:4/3;object-fit:cover}
+.gdd-refs p{font-size:15px;line-height:1.65;margin:0}
+
+.gdd-zoom{width:100vw;height:100vh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:rgba(5,5,5,.96);overflow:auto}
+.gdd-zoom[open]{display:grid;place-items:center}
+.gdd-zoom img{max-width:96vw;max-height:94vh;display:block;cursor:zoom-in}
+.gdd-zoom.is-actual img{max-width:none;max-height:none;cursor:zoom-out}
+.gdd-zoom button{position:fixed;top:16px;right:16px;min-width:44px;min-height:44px;padding:0 16px;border:1px solid #444;background:#0b0b0b;color:#fff;font:700 11px "Space Grotesk",sans-serif;letter-spacing:.12em}
+.gdd-zoom button:hover{border-color:var(--accent);color:var(--accent)}
+body:has(.gdd-zoom[open]){overflow:hidden}
+
+@media(max-width:900px){
+  .gdd-page{padding:104px 5vw 80px}
+  .gdd-layout{grid-template-columns:minmax(0,1fr);gap:36px;margin-top:30px}
+  .gdd-toc{position:static;max-height:none;border:1px solid var(--line)}
+  .gdd-toc summary{display:flex;justify-content:space-between;align-items:center;min-height:50px;padding:0 16px;color:#eee;font:700 12px "Space Grotesk",sans-serif;letter-spacing:.12em;cursor:pointer}
+  .gdd-toc summary:after{content:"+";color:var(--accent);font-size:20px}
+  .gdd-toc[open] summary:after{content:"–"}
+  .gdd-toc ol{margin:0 16px 14px}
+  .gdd-toc a{padding:10px 0 10px 16px;font-size:15px}
+  .gdd-body>section+section{margin-top:54px;padding-top:42px}
+}
+@media(max-width:620px){
+  .gdd-level{grid-template-columns:minmax(0,1fr);gap:22px}
+  .gdd-level .gdd-figure{max-width:300px}
+  .gdd-refs{grid-template-columns:minmax(0,1fr);gap:34px}
+  .gdd-mechanics,.gdd-mechanics tbody,.gdd-mechanics tr,.gdd-mechanics td{display:block}
+  .gdd-mechanics thead{display:none}
+  .gdd-table .gdd-mechanics tr{padding:16px 0;border-bottom:1px solid var(--line)}
+  .gdd-table .gdd-mechanics td{padding:0;border:0}
+  .gdd-table .gdd-mechanics td:first-child{margin-bottom:5px;font-size:17px}
+  .gdd-table .gdd-mechanics td:last-child{margin-top:7px;color:#8a8a85}
+}

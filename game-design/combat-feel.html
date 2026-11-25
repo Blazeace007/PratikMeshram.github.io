@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Combat Feel — improving combat feel in 2D stylized games, a game design breakdown by Pratik Meshram.">
+  <title>Combat Feel | Pratik Meshram</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="viewer.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="site-header">
+    <nav>
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#skills">Skills</a>
+      <a href="../index.html#game-design">Game Design</a>
+      <a href="../index.html#youtube">YouTube</a>
+      <a href="../index.html#top">About</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+    <a class="header-cta" href="../index.html#contact">Let's talk <span>↗</span></a>
+  </header>
+
+  <main class="deck-page">
+    <a class="deck-back" href="../index.html#game-design">← BACK TO GAME DESIGN</a>
+    <div class="deck-head">
+      <div>
+        <p class="eyebrow">COMBAT DESIGN · GAME FEEL</p>
+        <h1>Combat<br><em>Feel</em></h1>
+      </div>
+      <p>How hit flash, hit stop, knockback, camera shake and sound combine to make combat in 2D stylized games feel powerful, responsive and satisfying.</p>
+    </div>
+
+    <section class="deck" style="--stage:1920/989" aria-label="Combat Feel slides">
+      <div class="deck-stage">
+        <button class="deck-arrow deck-prev" type="button" aria-label="Previous slide">←</button>
+        <img class="deck-slide" src="../assets/images/game-design/combat-feel/slide-01.webp" alt="Title slide: Combat Feel, improving combat feel in 2D stylized games, by Pratik Meshram." draggable="false">
+        <button class="deck-arrow deck-next" type="button" aria-label="Next slide">→</button>
+      </div>
+      <div class="deck-bar">
+        <span class="deck-count" aria-live="polite">01 / 12</span>
+        <span class="deck-title">Combat Feel</span>
+        <button class="deck-full" type="button">FULL SCREEN ⤢</button>
+      </div>
+    </section>
+
+    <div class="deck-thumbs" style="--thumb:1920/989;--cols:4">
+      <button class="deck-thumb" type="button" aria-label="Slide 1: Combat Feel" data-src="../assets/images/game-design/combat-feel/slide-01.webp" data-title="Combat Feel" data-alt="Title slide: Combat Feel, improving combat feel in 2D stylized games, by Pratik Meshram."><img src="../assets/images/game-design/combat-feel/thumb-01.webp" alt=""></button>
+      <button class="deck-thumb" type="button" aria-label="Slide 2: Design Intent" data-src="../assets/images/game-design/combat-feel/slide-02.webp" data-title="Design Intent" data-alt="Objective: create combat that feels powerful, responsive and emotionally satisfying through tuned visual, auditory and kinetic feedback. Every attack should look, sound and feel powerful."><img src="../assets/images/game-design/combat-feel/thumb-02.webp" alt=""></button>
+      <button class="deck-thumb" type="button" aria-label="Slide 3: Core Design Pillars" data-src="../assets/images/game-design/combat-feel/slide-03.webp" data-title="Core Design Pillars" data-alt="Four pillars: responsiveness, clarity, weight and feedback loop, each with a description and implementation focus."><img src="../assets/images/game-design/combat-feel/thumb-03.webp" alt=""></button>
+      <button class="deck-thumb" type="button" aria-label="Slide 4: Hit Flash" data-src="../assets/images/game-design/combat-feel/slide-04.webp" data-title="Hit Flash" data-alt="Hit flash: the enemy sprite briefly flashes white for 0.1 seconds, giving instant visual confirmation that the attack connected."><img src="../assets/images/game-design/combat-feel/thumb-04.webp" alt=""></button>
+      <button class="deck-thumb" type="button" aria-label="Slide 5: Hit Stop" data-src="../assets/images/game-design/combat-feel/slide-05.webp" data-title="Hit Stop" data-alt="Hit stop: a micro pause during impact that emphasizes the weight of the attack. Light 0.05s, medium 0.1s, heavy 0.2s."><img src="../assets/images/game-design/combat-feel/thumb-05.webp" alt=""></button>
+      <button class="deck-thumb" type="button" aria-label="Slide 6: Visual Effects (VFX)" data-src="../assets/images/game-design/combat-feel/slide-06.webp" data-title="Visual Effects (VFX)" data-alt="Visual effects: slash trails, particles, directional bursts and screen flash visualize the moment of contact and the damage zone."><img src="../assets/images/game-design/combat-feel/thumb-06.webp" alt=""></button>
+      <button class="deck-thumb" type="button" aria-label="Slide 7: Knockback" data-src="../assets/images/game-design/combat-feel/slide-07.webp" data-title="Knockback" data-alt="Knockback: distance proportional to attack strength, with easing, communicates force transfer from player to enemy."><img src="../assets/images/game-design/combat-feel/thumb-07.webp" alt=""></button>
+      <button class="deck-thumb" type="button" aria-label="Slide 8: Animation Reaction" data-src="../assets/images/game-design/combat-feel/slide-08.webp" data-title="Animation Reaction" data-alt="Animation reaction: short hit reaction animations of 3 to 8 frames make the enemy&#x27;s body acknowledge the hit."><img src="../assets/images/game-design/combat-feel/thumb-08.webp" alt=""></button>
+      <button class="deck-thumb" type="button" aria-label="Slide 9: Camera Shake" data-src="../assets/images/game-design/combat-feel/slide-09.webp" data-title="Camera Shake" data-alt="Camera shake: small rapid shake for light attacks, larger and slower for heavy attacks, cinematic shake or zoom for finishers."><img src="../assets/images/game-design/combat-feel/thumb-09.webp" alt=""></button>
+      <button class="deck-thumb" type="button" aria-label="Slide 10: Sound Design" data-src="../assets/images/game-design/combat-feel/slide-10.webp" data-title="Sound Design" data-alt="Sound design: match sounds to attack type and intensity, layer multiple elements and sync exactly with the impact frame."><img src="../assets/images/game-design/combat-feel/thumb-10.webp" alt=""></button>
+      <button class="deck-thumb" type="button" aria-label="Slide 11: Feedback Chain" data-src="../assets/images/game-design/combat-feel/slide-11.webp" data-title="Feedback Chain" data-alt="Feedback chain: player input, animation start, hit detection, hit stop, VFX with sound and hit flash, enemy reaction and knockback, camera shake, return to flow or finisher."><img src="../assets/images/game-design/combat-feel/thumb-11.webp" alt=""></button>
+      <button class="deck-thumb" type="button" aria-label="Slide 12: Final Summary" data-src="../assets/images/game-design/combat-feel/slide-12.webp" data-title="Final Summary" data-alt="Final summary: prototype, playtest and iterate. Great combat feel is not about realism, it is about feeling and emotion."><img src="../assets/images/game-design/combat-feel/thumb-12.webp" alt=""></button>
+    </div>
+  </main>
+  <script src="viewer.js"></script>
+</body>
+</html>
