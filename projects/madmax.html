@@ -7,33 +7,42 @@
   <link rel="stylesheet" href="../style.css">
   <style>
     .project-page{max-width:1240px;margin:auto;padding:150px 4vw 100px}
-    .back-link{display:inline-block;color:#777;font:700 9px "Space Grotesk";letter-spacing:.15em;margin-bottom:45px}
+    .back-link{display:inline-block;color:#a8977a;font:700 9px "Space Grotesk";letter-spacing:.15em;margin-bottom:45px}
     .back-link:hover{color:var(--accent)}
     .project-page h1{font-size:clamp(60px,9vw,120px);line-height:.82;margin:0}
     .project-page .page-type{color:var(--accent);font:700 10px "Space Grotesk";letter-spacing:.18em;margin:20px 0 35px}
-    .full-video{margin-top:50px;background:#0d0d0d;border:1px solid #292929;aspect-ratio:16/9;position:relative}
+    .full-video{margin-top:50px;background:#130e09;border:1px solid #2e2416;aspect-ratio:16/9;position:relative}
     .full-video video{width:100%;height:100%;object-fit:cover;display:block}
-    .video-note{position:absolute;inset:0;display:grid;place-items:center;color:#555;font:700 10px "Space Grotesk";letter-spacing:.15em;pointer-events:none}
-    .project-page-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;margin-top:65px;border-top:1px solid #292929;padding-top:40px}
+    .video-note{position:absolute;inset:0;display:grid;place-items:center;color:#7a5c2c;font:700 10px "Space Grotesk";letter-spacing:.15em;pointer-events:none}
+    .project-page-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;margin-top:65px;border-top:1px solid #2e2416;padding-top:40px}
     .project-page h2{font-size:38px;margin-bottom:20px}
-    .project-page p{color:#888;font-size:14px;line-height:1.8}
-    .project-page .work-list{border-top:1px solid #292929}
-    .project-page .work-list p{padding:17px 0;border-bottom:1px solid #292929;margin:0}
+    .project-page p{color:#b9a88c;font-size:14px;line-height:1.8}
+    .project-page .work-list{border-top:1px solid #2e2416}
+    .project-page .work-list p{padding:17px 0;border-bottom:1px solid #2e2416;margin:0}
     .page-tech{display:flex;gap:8px;flex-wrap:wrap;margin-top:25px}
-    .page-tech span{border:1px solid #303030;padding:8px 10px;color:#777;font:700 8px "Space Grotesk";letter-spacing:.12em}
+    .page-tech span{border:1px solid #3a2d1c;padding:8px 10px;color:#a8977a;font:700 8px "Space Grotesk";letter-spacing:.12em}
     @media(max-width:700px){.project-page{padding:120px 6vw 80px}.project-page-grid{grid-template-columns:1fr;gap:40px}.project-page h1{font-size:62px}}
   </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500;1,600;1,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../subpage-theme.css">
 </head>
 <body>
   <div class="noise"></div>
   <header class="site-header">
-    <nav>
+    <a class="brand" href="../index.html#top" aria-label="Pratik Meshram, home">
+      <span class="brand-mark" aria-hidden="true">P<span>M</span></span>
+      <span class="brand-name">PRATIK MESHRAM</span>
+    </a>
+    <nav aria-label="Main">
       <a href="../index.html#work">Work</a>
       <a href="../index.html#skills">Skills</a>
+      <a href="../index.html#game-design">Game Design</a>
+      <a href="../index.html#youtube">YouTube</a>
       <a href="../index.html#about">About</a>
       <a href="../index.html#contact">Contact</a>
     </nav>
-    <a class="header-cta" href="../index.html#contact">Let's talk <span>↗</span></a>
   </header>
 
   <main class="project-page">
@@ -44,7 +53,7 @@
 
     <div class="full-video">
       <video controls playsinline preload="metadata">
-        <source src="../assets/videos/madmax-full.mp4" type="video/mp4">
+        <source src="../assets/videos/madmax.mp4" type="video/mp4">
       </video>
       <div class="video-note">ADD FULL PROJECT VIDEO</div>
     </div>

@@ -1,16 +1,16 @@
 /* Slide viewer shared by the Game Design pages. */
 .deck-page{max-width:1240px;margin:auto;padding:122px 4vw 90px}
-.deck-back{display:inline-block;color:#8a8a85;font:700 11px "Space Grotesk",sans-serif;letter-spacing:.15em;margin-bottom:30px}
+.deck-back{display:inline-block;color:#ad9c7f;font:700 11px "Space Grotesk",sans-serif;letter-spacing:.15em;margin-bottom:30px}
 .deck-back:hover{color:var(--accent)}
 .deck-head{display:flex;justify-content:space-between;align-items:end;gap:60px;margin-bottom:34px}
 .deck-head .eyebrow{margin-bottom:16px}
 .deck-head h1{font-size:clamp(40px,5.4vw,76px);line-height:.92}
-.deck-head>p{max-width:380px;margin:0;color:#8a8a85;font-size:14px;line-height:1.7}
+.deck-head>p{max-width:380px;margin:0;color:#ad9c7f;font-size:14px;line-height:1.7}
 
-.deck{border:1px solid var(--line);background:#0b0b0b;scroll-margin-top:96px}
+.deck{border:1px solid var(--line);background:#120d08;scroll-margin-top:96px}
 .deck-stage{position:relative;height:calc(100vh - 160px);min-height:420px;display:flex;align-items:center;justify-content:center;padding:18px 84px;touch-action:pan-y pinch-zoom}
 .deck-slide{max-width:100%;max-height:100%;width:auto;height:auto;display:block;cursor:zoom-in;-webkit-user-select:none;user-select:none}
-.deck-arrow{position:absolute;z-index:2;top:50%;transform:translateY(-50%);width:50px;height:50px;padding:0;border:1px solid #3a3a3a;background:rgba(8,8,8,.82);color:#fff;font:500 20px/1 "Space Grotesk",sans-serif;transition:border-color .2s,color .2s}
+.deck-arrow{position:absolute;z-index:2;top:50%;transform:translateY(-50%);width:50px;height:50px;padding:0;border:1px solid #433322;background:rgba(8,8,8,.82);color:#fff;font:500 20px/1 "Space Grotesk",sans-serif;transition:border-color .2s,color .2s}
 .deck-arrow:hover:not(:disabled){border-color:var(--accent);color:var(--accent)}
 .deck-arrow:disabled{opacity:.25;cursor:default}
 .deck-prev{left:18px}
@@ -18,19 +18,19 @@
 
 .deck-bar{display:flex;align-items:center;gap:20px;min-height:54px;padding:0 18px;border-top:1px solid var(--line);font:700 11px "Space Grotesk",sans-serif;letter-spacing:.1em}
 .deck-count{color:var(--accent);white-space:nowrap}
-.deck-title{flex:1;min-width:0;color:#ddd;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.deck-full{min-height:44px;padding:0;border:0;background:none;color:#aaa;font:inherit;letter-spacing:.12em;white-space:nowrap}
+.deck-title{flex:1;min-width:0;color:#efe3cc;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.deck-full{min-height:44px;padding:0;border:0;background:none;color:#cdbb9d;font:inherit;letter-spacing:.12em;white-space:nowrap}
 .deck-full:hover{color:var(--accent)}
 
 .deck-thumbs{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,116px);gap:8px;margin-top:10px}
-.deck-thumb{display:block;padding:0;border:1px solid var(--line);background:#111;aspect-ratio:var(--thumb,1);overflow:hidden}
+.deck-thumb{display:block;padding:0;border:1px solid var(--line);background:#150f0a;aspect-ratio:var(--thumb,1);overflow:hidden}
 .deck-thumb img{width:100%;height:100%;object-fit:cover;object-position:top left;display:block;opacity:.5;transition:opacity .2s}
 .deck-thumb:hover img,.deck-thumb[aria-current] img{opacity:1}
 .deck-thumb[aria-current]{border-color:var(--accent)}
 .deck-page :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 
 /* Full screen fits the slide; clicking the slide toggles actual size. */
-.deck.is-full{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;border:0;background:#050505}
+.deck.is-full{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;border:0;background:#070504}
 .deck.is-full .deck-stage{flex:1;height:auto;min-height:0;padding:10px 84px}
 .deck.is-full.is-zoomed .deck-stage{display:block;overflow:auto;padding:0;touch-action:auto}
 .deck.is-full.is-zoomed .deck-slide{max-width:none;max-height:none;margin:0 auto;cursor:zoom-out}

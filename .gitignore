@@ -1,0 +1,23 @@
+# Local tools
+.claude/
+
+# Source / original files kept on this computer only (the site uses the smaller web versions)
+assets/images/home/New/
+assets/images/about pic.jpg
+assets/images/pratik-profile.jpg
+assets/images/home/mohit-hero.webp
+
+# Original slide exports (web versions live in assets/images/game-design/<slug>/)
+assets/images/Final Fantasy 7 Camera Design/
+assets/images/Game Design Rule/
+assets/images/Peak End Rule/
+assets/images/Tutorial Design/
+assets/images/game-design/Half Life 2/
+assets/images/game-design/Combat Feel/
+
+# Used only by the old design (kept locally and in the backup folder)
+assets/images/game-design/*.jpg
+assets/images/youtube/*.jpg
+assets/images/projects/*.jpg
+assets/videos/zard.mp4
+assets/videos/last-laugh.mp4

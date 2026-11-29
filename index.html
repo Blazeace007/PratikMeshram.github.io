@@ -3,799 +3,592 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Pratik Meshram — Unity Game Developer portfolio." />
+  <meta name="description" content="Pratik Meshram — Unity game developer, game designer and storyteller. Games, systems, design breakdowns, videos and writing." />
+  <meta name="theme-color" content="#0c0906" />
   <title>Pratik Meshram | Game Developer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500;1,600;1,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/images/home/pratik-hero.webp">
+  <script>(function(){var m=null;try{m=localStorage.getItem("motion")}catch(e){}if(m?m==="calm":matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.className+=" calm"})()</script>
+  <link rel="stylesheet" href="home.css" />
 </head>
 <body>
-  <div class="noise"></div>
-  <div class="cursor-glow"></div>
+  <a class="skip" href="#work">Skip to my work</a>
+  <canvas id="embers" aria-hidden="true"></canvas>
 
   <header class="site-header">
-    <nav>
+    <a class="brand" href="#top" aria-label="Pratik Meshram, back to top">
+      <span class="brand-mark" aria-hidden="true">P<span>M</span></span>
+      <span class="brand-name">PRATIK MESHRAM</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span></span><span></span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
       <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
       <a href="#skills">Skills</a>
       <a href="#game-design">Game Design</a>
       <a href="#youtube">YouTube</a>
-      <a href="#top">About</a>
+      <a href="#about">About</a>
       <a href="#contact">Contact</a>
     </nav>
-    <a class="header-cta" href="#contact">Let's talk <span>↗</span></a>
+    <button class="motion-toggle" type="button" aria-pressed="true"><i aria-hidden="true">✦</i><b>Motion</b></button>
   </header>
 
   <main id="top">
-    <section id="top" class="hero section">
-      <div class="hero-grid"></div>
 
-      <div class="hero-layout">
-        <div class="hero-copy reveal">
-          <p class="hero-name">PRATIK MESHRAM</p>
-          <p class="eyebrow"><span class="status-dot"></span> GAME DEVELOPER · GAME DESIGNER · CONTENT CREATOR</p>
+    <!-- 00 HERO — entering the world -->
+    <section class="chapter hero" aria-label="Introduction">
+      <div class="ch-bg"><div class="rays"></div></div>
+      <div class="ch-fx code-drift" aria-hidden="true">
+        <span style="left:46%;top:16%">void Update() { HandleInput(); }</span>
+        <span style="left:58%;top:70%;animation-delay:-3s">photonView.RPC("Hit", RpcTarget.All);</span>
+        <span style="left:6%;top:88%;animation-delay:-6s">state = State.Parry;</span>
+        <span style="left:40%;top:92%;animation-delay:-2s">[SerializeField] float hitStop = 0.1f;</span>
+        <span style="left:70%;top:12%;animation-delay:-5s">Addressables.LoadAssetAsync&lt;GameObject&gt;</span>
+      </div>
+      <div class="halo" aria-hidden="true"></div>
+      <div class="ch-char" data-speed="-0.08" data-glyphs="✦✧·✦"><span class="float" style="--img:url('assets/images/home/pratik-hero.webp');--gx:58%;--gy:38%;--gc:rgba(255,196,110,.55)"><span class="glow" aria-hidden="true"></span><img src="assets/images/home/pratik-hero.webp" width="530" height="990" alt="Pratik Meshram"></span></div>
 
-          <h1>I build games,<br><em>design systems,</em><br>and tell stories.</h1>
-
-          <p class="hero-tagline">
-            Creating interactive experiences that are built to be played,
-            understood, and remembered.
-          </p>
-
-          <p class="hero-summary">
-            Senior Unity Game Developer with 6+ years of experience building
-            multiplayer, mobile, and PC games, with a strong focus on gameplay
-            programming, game systems, networking, backend integration, and live operations.
-            Alongside game development, I've spent 3+ years creating content around
-            games, storytelling, psychology, philosophy, and player experience.
-          </p>
-
+      <div class="ch-inner hero-grid">
+        <div class="hero-copy">
+          <p class="badge">PRATIK MESHRAM</p>
+          <h1>I build <em>games,</em> <em>design systems,</em><br>and tell <em>stories.</em></h1>
+          <p class="roles"><span>Game Developer</span><span>Game Designer</span><span>Content Creator</span></p>
+          <p class="hero-summary">Senior Unity game developer with 6+ years building multiplayer, mobile and PC games — gameplay programming, systems, networking, backend and live operations. I also spend my time designing systems and exploring the psychology of player experience.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#work">View my work <span>↓</span></a>
-            <a class="btn btn-ghost" href="assets/Pratik_Meshram_Latest_Resume.pdf" download="Pratik_Meshram_Latest_Resume.pdf">Download resume <span>↗</span></a>
+            <a class="btn btn-gold" href="#work">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9h4M8 7v4M15 10h.01M18 9h.01"/><path d="M7 5h10a5 5 0 0 1 4.9 6l-.9 4.6A2.5 2.5 0 0 1 16.6 17L15 15H9l-1.6 2a2.5 2.5 0 0 1-4.4-1.4L2.1 11A5 5 0 0 1 7 5Z"/></svg>
+              View my work <span class="arrow" aria-hidden="true">→</span></a>
+            <a class="btn btn-ghost" href="assets/Pratik_Meshram_Latest_Resume.pdf" download="Pratik_Meshram_Latest_Resume.pdf">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
+              Download resume</a>
           </div>
         </div>
 
-        <div class="hero-profile reveal">
-          <div class="profile-frame">
-            <div class="profile-corner corner-tl"></div>
-            <div class="profile-corner corner-tr"></div>
-            <div class="profile-corner corner-bl"></div>
-            <div class="profile-corner corner-br"></div>
-
-            <img
-              src="assets/images/pratik-profile.jpg"
-              alt="Pratik Meshram"
-              class="profile-image"
-            />
-
-            <div class="profile-scan"></div>
-
-            <div class="profile-label profile-top">
-              <span>PRATIK / 001</span>
-              <span>UNITY × C#</span>
-            </div>
-
-            <div class="profile-label profile-bottom">
-              <span>GAMEPLAY</span>
-              <span>DESIGN</span>
-              <span>STORY</span>
-            </div>
-          </div>
-
-          <div class="photo-links">
-        <a href="https://www.linkedin.com/in/pratik-meshram-870180181/" target="_blank" rel="noopener" aria-label="LinkedIn">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 3.5A2.2 2.2 0 1 1 5.2 7.9a2.2 2.2 0 0 1 0-4.4ZM3.3 9.5h3.8v11.2H3.3V9.5Zm6.1 0H13v1.53h.05c.5-.94 1.72-1.93 3.54-1.93 3.78 0 4.48 2.49 4.48 5.73v5.87h-3.76v-5.2c0-1.24-.02-2.84-1.73-2.84-1.74 0-2 1.36-2 2.75v5.29H9.4V9.5Z"/></svg>
-          <span>LinkedIn</span>
-        </a>
-        <a href="https://www.youtube.com/@BlazeGameTalk007/videos" target="_blank" rel="noopener" aria-label="YouTube">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.2 6.2a3 3 0 0 0-2.1-2.12C19.25 3.6 12 3.6 12 3.6s-7.25 0-9.1.48A3 3 0 0 0 .8 6.2 31 31 0 0 0 .32 12a31 31 0 0 0 .48 5.8 3 3 0 0 0 2.1 2.12c1.85.48 9.1.48 9.1.48s7.25 0 9.1-.48a3 3 0 0 0 2.1-2.12 31 31 0 0 0 .48-5.8 31 31 0 0 0-.48-5.8ZM9.6 15.8V8.2l6.4 3.8-6.4 3.8Z"/></svg>
-          <span>YouTube</span>
-        </a>
-        <a href="mailto:pratikls007@gmail.com" aria-label="Email">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5.5h17A1.5 1.5 0 0 1 22 7v10a1.5 1.5 0 0 1-1.5 1.5h-17A1.5 1.5 0 0 1 2 17V7a1.5 1.5 0 0 1 1.5-1.5Zm0 2.1 8.5 5.7 8.5-5.7V7l-8.5 5.7L3.5 7v.6Z"/></svg>
-          <span>Email</span>
-        </a>
-        <a href="tel:+919479052332" aria-label="Phone">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 2.5h3.1l1.5 5-1.9 1.7a15.7 15.7 0 0 0 5.5 5.5l1.7-1.9 5 1.5v3.1c0 1-.8 1.8-1.8 1.8C10.8 19.2 4.8 13.2 4.8 4.3c0-1-.8-1.8-1.8-1.8Z"/></svg>
-          <span>Phone</span>
-        </a>
+        <ul class="skill-list" aria-label="Core skills">
+          <li style="--i:0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 21 7v10l-9 5-9-5V7Z"/><path d="M12 12 21 7M12 12v10M12 12 3 7"/></svg><span>Unity <b>(6+ years)</b></span></li>
+          <li style="--i:1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg><span>C# · OOP · Systems</span></li>
+          <li style="--i:2"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><span>Multiplayer · Mobile · PC</span></li>
+          <li style="--i:3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5Z"/><path d="m3 13 9 5 9-5M3 17.5 12 22l9-4.5"/></svg><span>Game Design · Level Design</span></li>
+          <li style="--i:4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 1 1 9-9c0 3-2 4-4 4h-2a2 2 0 0 0-1 3.7c.6.6.4 1.3-2 1.3Z"/><circle cx="7.5" cy="11" r="1"/><circle cx="11" cy="7" r="1"/><circle cx="16" cy="9" r="1"/></svg><span>Player Psychology · Narrative</span></li>
+        </ul>
       </div>
-
-          <div class="profile-caption">
-            <span>BASED IN INDIA</span>
-            <span>6+ YEARS / GAME DEVELOPMENT</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="hero-meta reveal">
-        <div><span>06+</span><small>Years<br>game development</small></div>
-        <div><span>03+</span><small>Years<br>content creation</small></div>
-        <div><span>UNITY</span><small>Primary<br>engine</small></div>
-      </div>
-
-      <div class="scroll-cue">SCROLL TO EXPLORE <span>↓</span></div>
     </section>
+    <div class="bridge" aria-hidden="true"><i></i></div>
 
-    <section id="work" class="section work-section">
-      <div class="section-heading reveal">
-        <div>
-          <p class="eyebrow">01 / SELECTED PROJECTS</p>
-          <h2>Games I've<br><em>built & shipped.</em></h2>
+    <!-- 01 GAMES — main attraction -->
+    <section class="chapter games has-scene" id="work" aria-labelledby="work-title">
+      <div class="ch-bg"></div>
+      <div class="ch-fx"></div>
+      <div class="ch-inner">
+        <div class="ch-top">
+        <header class="ch-head reveal">
+          <span class="ch-num" aria-hidden="true">01</span>
+          <div><h2 id="work-title">Games I've built &amp; shipped</h2><p>Commercial games, prototypes and live projects across mobile and PC.</p></div>
+        </header>
+          <div class="ch-char scene" data-speed="0.08" data-glyphs="01{};&lt;&gt;01"><span class="float" style="--img:url('assets/images/home/mohit-builder.webp');--gx:30%;--gy:44%;--gc:rgba(110,170,255,.55)"><span class="glow" aria-hidden="true"></span><img src="assets/images/home/mohit-builder.webp" width="768" height="504" alt="" loading="lazy"></span></div>
         </div>
-        <p class="section-intro">A selection of games, prototypes and interactive experiences I've worked on as a programmer, game developer and designer.</p>
-      </div>
 
-      <div class="projects-grid">
+        <div class="game-grid">
+          <article class="game-card reveal" style="--i:0" data-video="assets/videos/previews/madmax.mp4">
+            <div class="game-media"><img src="assets/images/home/madmax-poster.webp" width="900" height="495" alt="MadMax gameplay" loading="lazy"><span class="game-status"><i></i>Live · Android</span></div>
+            <div class="game-body">
+              <h3 class="game-title">MadMax</h3>
+              <span class="chip">Multiplayer Shooter</span>
+              <p>A multiplayer shooter with Photon networking, inspired by Mini Militia and built around real-time player interaction.</p>
+              <p class="my-work"><b>My work:</b> multiplayer gameplay, Photon networking, core systems, networked interactions.</p>
+              <div class="tags"><span>Unity</span><span>C#</span><span>Photon</span></div>
+              <span class="card-cta">Google Play <span class="arrow" aria-hidden="true">↗</span></span>
+            </div>
+            <a class="card-link" href="https://play.google.com/store/apps/details?id=com.BlazonGmaes.MadMax" target="_blank" rel="noopener" aria-label="MadMax on Google Play"></a>
+          </article>
 
-        <article class="project-card reveal">
-          <a class="project-card-media" href="https://play.google.com/store/apps/details?id=com.BlazonGmaes.MadMax" target="_blank" rel="noopener">
-            <video class="project-video-player" autoplay muted loop playsinline preload="metadata"><source src="assets/videos/madmax.mp4" type="video/mp4"></video>
-          </a>
-          <div class="project-card-body">
-            <div class="project-meta"><span>01</span><span>MULTIPLAYER SHOOTER</span></div>
-            <h3>MadMax</h3>
-            <p>A multiplayer shooting game with Photon networking, inspired by Mini Militia and built around real-time player interaction.</p>
-            <div class="project-contribution"><b>MY WORK</b><span>Multiplayer gameplay · Photon networking · Core gameplay systems · Networked player interactions</span></div>
-            <div class="project-footer"><div class="project-tech"><span>UNITY</span><span>C#</span><span>PHOTON</span></div><a href="https://play.google.com/store/apps/details?id=com.BlazonGmaes.MadMax" target="_blank" rel="noopener">GOOGLE PLAY ↗</a></div>
-          </div>
-        </article>
+          <article class="game-card reveal" style="--i:1" data-video="assets/videos/previews/zard.mp4">
+            <div class="game-media"><img src="assets/images/home/zard-poster.webp" width="900" height="495" alt="Zard gameplay" loading="lazy"><span class="game-status"><i></i>Prototype · PC</span></div>
+            <div class="game-body">
+              <h3 class="game-title">Zard</h3>
+              <span class="chip">3D Combat Prototype</span>
+              <p>A 3D combat prototype exploring responsive attacks, combos, AI, hit impact and timing windows.</p>
+              <p class="my-work"><b>My work:</b> combat systems, combo flow, AI, hit impact, parry mechanics.</p>
+              <div class="tags"><span>Combat</span><span>AI</span><span>Game Feel</span></div>
+              <span class="card-cta">View project <span class="arrow" aria-hidden="true">→</span></span>
+            </div>
+            <a class="card-link" href="projects/zard.html" aria-label="View Zard project"></a>
+          </article>
 
-        <article class="project-card reveal">
-          <a class="project-card-media" href="projects/zard.html">
-            <video class="project-video-player" autoplay muted loop playsinline preload="metadata"><source src="assets/videos/zard.mp4" type="video/mp4"></video>
-          </a>
-          <div class="project-card-body">
-            <div class="project-meta"><span>02</span><span>3D COMBAT PROTOTYPE</span></div>
-            <h3>Zard</h3>
-            <p>A 3D combat prototype exploring responsive attacks, combos, AI, hit impact and timing windows.</p>
-            <div class="project-contribution"><b>MY WORK</b><span>Combat systems · Combo flow · AI · Hit impact · Timing windows · Player responsiveness · Parry mechanics</span></div>
-            <div class="project-footer"><div class="project-tech"><span>UNITY</span><span>C#</span><span>COMBAT DESIGN</span></div><a href="projects/zard.html">VIEW PROJECT ↗</a></div>
-          </div>
-        </article>
+          <article class="game-card reveal" style="--i:2" data-video="assets/videos/previews/ballsy.mp4">
+            <div class="game-media"><img src="assets/images/home/ballsy-poster.webp" width="900" height="495" alt="Ballsy gameplay" loading="lazy"><span class="game-status"><i></i>Live · Android</span></div>
+            <div class="game-body">
+              <h3 class="game-title">Ballsy</h3>
+              <span class="chip">Physics Puzzle</span>
+              <p>A physics puzzle game inspired by the pull-and-release feel of Angry Birds.</p>
+              <p class="my-work"><b>My work:</b> physics-driven gameplay, core puzzle interactions, pull-and-release.</p>
+              <div class="tags"><span>Physics</span><span>Level Design</span><span>Mobile</span></div>
+              <span class="card-cta">Google Play <span class="arrow" aria-hidden="true">↗</span></span>
+            </div>
+            <a class="card-link" href="https://play.google.com/store/apps/details?id=com.BlazonGames.Ballsy2" target="_blank" rel="noopener" aria-label="Ballsy on Google Play"></a>
+          </article>
 
-        <article class="project-card reveal">
-          <a class="project-card-media" href="https://play.google.com/store/apps/details?id=com.BlazonGames.Ballsy2" target="_blank" rel="noopener">
-            <video class="project-video-player" autoplay muted loop playsinline preload="metadata"><source src="assets/videos/ballsy.mp4" type="video/mp4"></video>
-          </a>
-          <div class="project-card-body">
-            <div class="project-meta"><span>03</span><span>PHYSICS-BASED PUZZLE</span></div>
-            <h3>Ballsy</h3>
-            <p>A puzzle game with physics bodies inspired by the pull-and-release feature of Angry Birds.</p>
-            <div class="project-contribution"><b>MY WORK</b><span>Physics-driven gameplay · Core puzzle interactions · Pull-and-release gameplay</span></div>
-            <div class="project-footer"><div class="project-tech"><span>UNITY</span><span>C#</span><span>PHYSICS</span></div><a href="https://play.google.com/store/apps/details?id=com.BlazonGames.Ballsy2" target="_blank" rel="noopener">GOOGLE PLAY ↗</a></div>
-          </div>
-        </article>
+          <article class="game-card reveal" style="--i:3" data-video="assets/videos/previews/last-laugh.mp4">
+            <div class="game-media"><img src="assets/images/home/last-laugh-poster.webp" width="900" height="495" alt="Last Laugh gameplay" loading="lazy"><span class="game-status"><i></i>Project · PC</span></div>
+            <div class="game-body">
+              <h3 class="game-title">Last Laugh</h3>
+              <span class="chip">2D Platformer</span>
+              <p>A 2D platformer developed as a focused gameplay and systems project.</p>
+              <p class="my-work"><b>My work:</b> gameplay programming, player systems, 2D development.</p>
+              <div class="tags"><span>2D</span><span>Player Systems</span><span>Level Design</span></div>
+              <span class="card-cta">View project <span class="arrow" aria-hidden="true">→</span></span>
+            </div>
+            <a class="card-link" href="projects/last-laugh.html" aria-label="View Last Laugh project"></a>
+          </article>
 
-        <article class="project-card reveal">
-          <a class="project-card-media" href="projects/last-laugh.html">
-            <video class="project-video-player" autoplay muted loop playsinline preload="metadata"><source src="assets/videos/last-laugh.mp4" type="video/mp4"></video>
-          </a>
-          <div class="project-card-body">
-            <div class="project-meta"><span>04</span><span>2D PLATFORMER</span></div>
-            <h3>Last Laugh</h3>
-            <p>A 2D platformer project developed as a focused gameplay and systems project.</p>
-            <div class="project-contribution"><b>MY WORK</b><span>Gameplay programming · Player systems · 2D game development</span></div>
-            <div class="project-footer"><div class="project-tech"><span>UNITY</span><span>C#</span><span>2D</span></div><a href="projects/last-laugh.html">VIEW PROJECT ↗</a></div>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <a class="project-card-media" href="https://play.google.com/store/apps/details?id=com.metronome.capital&hl=en_IN" target="_blank" rel="noopener">
-            <video class="project-video-player" autoplay muted loop playsinline preload="metadata"><source src="assets/videos/capital-rush.mp4" type="video/mp4"></video>
-          </a>
-          <div class="project-card-body">
-            <div class="project-meta"><span>05</span><span>TRADING GAME · MOBILE</span></div>
-            <h3>Capital Rush</h3>
-            <p>A trading game with real-time buying and selling, available in Capital Rush and Capital Rush 3D versions.</p>
-            <div class="project-contribution"><b>MY WORK</b><span>Gameplay systems · Real-time trading mechanics · Economy · Progression · Payments · Analytics · Live operations</span></div>
-            <div class="project-footer"><div class="project-tech"><span>UNITY</span><span>C#</span><span>PLAYFAB</span><span>FIREBASE</span></div><a href="https://play.google.com/store/apps/details?id=com.metronome.capital&hl=en_IN" target="_blank" rel="noopener">GOOGLE PLAY ↗</a></div>
-          </div>
-        </article>
-</div>
-
-      <div class="education-projects reveal">
-        <div class="education-heading">
-          <div><p class="eyebrow">EDUCATIONAL GAMES</p><h3>Small projects. <em>Clear purpose.</em></h3></div>
-          <p>Short-form educational games built around simple learning interactions.</p>
+          <article class="game-card reveal" style="--i:4" data-video="assets/videos/previews/capital-rush.mp4">
+            <div class="game-media"><img src="assets/images/home/capital-rush-poster.webp" width="900" height="506" alt="Capital Rush gameplay" loading="lazy"><span class="game-status"><i></i>Live · Mobile</span></div>
+            <div class="game-body">
+              <h3 class="game-title">Capital Rush</h3>
+              <span class="chip">Mobile Trading Game</span>
+              <p>A live trading game with real-time buying and selling, in 2D and 3D versions.</p>
+              <p class="my-work"><b>My work:</b> real-time trading, economy, progression, payments, analytics, live ops.</p>
+              <div class="tags"><span>PlayFab</span><span>Firebase</span><span>Live Ops</span></div>
+              <span class="card-cta">Google Play <span class="arrow" aria-hidden="true">↗</span></span>
+            </div>
+            <a class="card-link" href="https://play.google.com/store/apps/details?id=com.metronome.capital&amp;hl=en_IN" target="_blank" rel="noopener" aria-label="Capital Rush on Google Play"></a>
+          </article>
         </div>
-        <div class="education-grid">
-          <a href="https://blazeace.itch.io/trainmaths" target="_blank" rel="noopener"><span>01</span><strong>Train Maths</strong><small>EDUCATIONAL · ITCH.IO ↗</small></a>
-          <a href="https://blazeace.itch.io/soroban" target="_blank" rel="noopener"><span>02</span><strong>Soroban</strong><small>EDUCATIONAL · ITCH.IO ↗</small></a>
-          <a href="https://blazeace.itch.io/summaths" target="_blank" rel="noopener"><span>03</span><strong>SumMaths</strong><small>EDUCATIONAL · ITCH.IO ↗</small></a>
+
+        <div class="small-projects reveal">
+          <div class="sp-head">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5Z"/><path d="m3 13 9 5 9-5M3 17.5 12 22l9-4.5"/></svg>
+            <div><h3>Small projects. Clear purpose.</h3><p>Focused, educational and experimental games.</p></div>
+          </div>
+          <a class="sp-item" href="https://blazeace.itch.io/trainmaths" target="_blank" rel="noopener">
+            <span class="sp-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="13" rx="3"/><path d="M5 10h14M9 20l-2 2M15 20l2 2M8 16l-1 4h10l-1-4"/><circle cx="9" cy="13" r=".6"/><circle cx="15" cy="13" r=".6"/></svg></span>
+            <span><strong>Train Maths</strong><small>Math learning game for early grades.</small></span><span class="arrow" aria-hidden="true">↗</span></a>
+          <a class="sp-item" href="https://blazeace.itch.io/soroban" target="_blank" rel="noopener">
+            <span class="sp-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16"/><path d="M3 9h18M7 4v16M12 4v16M17 4v16"/><circle cx="7" cy="7" r="1.3"/><circle cx="12" cy="13" r="1.3"/><circle cx="17" cy="16" r="1.3"/><circle cx="7" cy="12" r="1.3"/></svg></span>
+            <span><strong>Soroban</strong><small>Digital soroban for mental maths practice.</small></span><span class="arrow" aria-hidden="true">↗</span></a>
+          <a class="sp-item" href="https://blazeace.itch.io/summaths" target="_blank" rel="noopener">
+            <span class="sp-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="8" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/><rect x="13" y="13" width="8" height="8" rx="1.5"/><path d="M7 5v4M5 7h4M15 7h4M5.5 15.5l3 3M8.5 15.5l-3 3M15 16h4M15 18h4"/></svg></span>
+            <span><strong>SumMaths</strong><small>Quick maths exercises with a game-like flow.</small></span><span class="arrow" aria-hidden="true">↗</span></a>
         </div>
       </div>
     </section>
+    <div class="bridge" aria-hidden="true"><i></i></div>
 
-<section id="skills" class="section skills-section visual-skills-section">
-      <div class="section-heading reveal">
-        <div>
-          <p class="eyebrow">03 / SKILLS & TOOLBOX</p>
-          <h2>My <em>toolbox.</em></h2>
+    <!-- 02 EXPERIENCE — the road so far -->
+    <section class="chapter experience" id="experience" aria-labelledby="exp-title">
+      <div class="ch-bg"></div>
+      <div class="ch-inner">
+        <div class="exp-top">
+          <header class="ch-head reveal">
+            <span class="ch-num" aria-hidden="true">02</span>
+            <div><h2 id="exp-title">Experience</h2><p>From mobile games to multiplayer, live ops and AR — the studios I've built with.</p></div>
+          </header>
+          <a class="btn btn-ghost reveal" href="https://www.linkedin.com/in/pratik-meshram-870180181/" target="_blank" rel="noopener">Full history on LinkedIn <span class="arrow" aria-hidden="true">↗</span></a>
         </div>
-        <p class="section-intro">
-          Game development is my core skillset — from gameplay and architecture to networking,
-          backend systems, optimization, production and shipping.
-        </p>
-      </div>
 
-      <div class="visual-skills">
-        <div class="visual-skill-group reveal">
-          <div class="visual-skill-heading">
-            <span>01</span>
-            <strong>GAME DEVELOPMENT</strong>
-          </div>
-          <div class="visual-skill-grid">
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/unity.png" alt="Unity">
-              </div>
-              <span>Unity</span>
+        <ol class="timeline">
+          <li class="job reveal current" style="--i:0">
+            <span class="job-when">Aug 2026 – Present</span>
+            <div class="job-main">
+              <h3>Senior AR Game Developer / Level &amp; Combat Designer</h3>
+              <p class="job-org">Zunisha Private Limited <span>· Remote · Australia</span></p>
+              <p class="job-text">Ultraverse — a connected PC and AR game. FPS gameplay, level and combat design, enemy AI and modular architecture, plus AR spatial scanning and location-based loot.</p>
+              <div class="tags"><span>FPS</span><span>Level Design</span><span>Enemy AI</span><span>AR</span></div>
             </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/csharp.png" alt="C#">
-              </div>
-              <span>C#</span>
+          </li>
+          <li class="job reveal" style="--i:1">
+            <span class="job-when">Nov 2025 – Jul 2026</span>
+            <div class="job-main">
+              <h3>Senior Unity Game Developer / Designer</h3>
+              <p class="job-org">MunchTechnoZ <span>· Remote · India</span></p>
+              <p class="job-text">A real-time multiplayer wrestling-inspired arena game and a PC roguelike. Photon Fusion networking, GDDs, asset bundling, SDK and purchase integrations, Steam release prep.</p>
+              <div class="tags"><span>Photon Fusion</span><span>Steam</span><span>Game Design</span></div>
             </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/oop-solid.svg" alt="OOP & SOLID">
-              </div>
-              <span>OOP & SOLID</span>
+          </li>
+          <li class="job reveal" style="--i:2">
+            <span class="job-when">May 2023 – Nov 2025</span>
+            <div class="job-main">
+              <h3>Senior Unity Game Developer</h3>
+              <p class="job-org">Capital Rush <span>· Remote · Bengaluru</span></p>
+              <p class="job-text">Real-time trading game: multiplayer, PlayFab and Firebase backend, economy and progression design, payments, analytics and live operations.</p>
+              <div class="tags"><span>PlayFab</span><span>Firebase</span><span>Live Ops</span></div>
             </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/design-patterns.png" alt="Design Patterns">
-              </div>
-              <span>Design Patterns</span>
+          </li>
+          <li class="job reveal older" style="--i:3">
+            <span class="job-when">Dec 2022 – May 2023</span>
+            <div class="job-main">
+              <h3>Software Engineer</h3>
+              <p class="job-org">Woodiewin Technologies <span>· Remote · Raipur</span></p>
+              <p class="job-text">Led PvP card and casino game projects; rapid prototyping with state machines and SOLID design; Android and iOS releases.</p>
+              <div class="tags"><span>Project Lead</span><span>Prototyping</span></div>
             </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/state-machine.png" alt="State Machines">
-              </div>
-              <span>State Machines</span>
+          </li>
+          <li class="job reveal older" style="--i:3">
+            <span class="job-when">Oct 2022 – Dec 2022</span>
+            <div class="job-main">
+              <h3>Unity WebGL Developer · Freelance</h3>
+              <p class="job-org">PakkaProfile <span>· Remote · Bengaluru</span></p>
+              <p class="job-text">Interview-based WebGL game with speech recognition, a MongoDB backend and web integration.</p>
+              <div class="tags"><span>WebGL</span><span>Web APIs</span></div>
             </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/scriptableobjects.svg" alt="ScriptableObjects">
-              </div>
-              <span>ScriptableObjects</span>
+          </li>
+          <li class="job reveal older" style="--i:3">
+            <span class="job-when">Jan 2022 – Oct 2022</span>
+            <div class="job-main">
+              <h3>Game Programmer / Developer</h3>
+              <p class="job-org">WebMobril Technologies <span>· Indore</span></p>
+              <p class="job-text">Multiple Android and iOS games: Photon multiplayer, REST APIs, Firebase, ads and notifications.</p>
+              <div class="tags"><span>Photon</span><span>Mobile</span></div>
             </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/debugging.png" alt="Debugging & Profiling">
-              </div>
-              <span>Debugging & Profiling</span>
+          </li>
+          <li class="job reveal older" style="--i:3">
+            <span class="job-when">Jan 2019 – Dec 2021</span>
+            <div class="job-main">
+              <h3>Junior Game Developer</h3>
+              <p class="job-org">TriOops Private Limited <span>· Noida</span></p>
+              <p class="job-text">Gameplay, UI and physics for casual and board games in Unity and C#.</p>
+              <div class="tags"><span>Unity</span><span>C#</span></div>
             </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/optimization.png" alt="Performance Optimization">
-              </div>
-              <span>Performance Optimization</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/rapid-prototyping.svg" alt="Rapid Prototyping">
-              </div>
-              <span>Rapid Prototyping</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/ar-vr.svg" alt="AR/VR">
-              </div>
-              <span>AR/VR</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/godot.svg" alt="Godot">
-              </div>
-              <span>Godot</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/procedural-generation.svg" alt="Procedural Generation">
-              </div>
-              <span>Procedural Generation</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/ecs-dots.svg" alt="ECS / DOTS">
-              </div>
-              <span>ECS / DOTS</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/gamemaker.svg" alt="GameMaker">
-              </div>
-              <span>GameMaker</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/data-structures.svg" alt="Data Structures">
-              </div>
-              <span>Data Structures</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/android-studio.svg" alt="Android Studio">
-              </div>
-              <span>Android Studio</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/math-physics.svg" alt="Math & Physics">
-              </div>
-              <span>Math & Physics</span>
-            </div>
-          </div>
+          </li>
+        </ol>
+        <div class="exp-foot reveal">
+          <button class="exp-more" type="button" aria-expanded="false">Show earlier roles (4)</button>
+          <p class="edu"><b>Education</b> B.E. Mechanical Engineering · CSVTU, Bhilai — I switched from engineering to games out of curiosity about why games create memorable experiences.</p>
         </div>
-        <div class="visual-skill-group reveal">
-          <div class="visual-skill-heading">
-            <span>02</span>
-            <strong>MULTIPLAYER & BACKEND</strong>
-          </div>
-          <div class="visual-skill-grid">
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/photon.png" alt="Photon Fusion 2">
-              </div>
-              <span>Photon Fusion 2</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/netcode.png" alt="Netcode">
-              </div>
-              <span>Netcode</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/playfab.png" alt="PlayFab">
-              </div>
-              <span>PlayFab</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/firebase.png" alt="Firebase">
-              </div>
-              <span>Firebase</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/rest-api.png" alt="REST APIs">
-              </div>
-              <span>REST APIs</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/json.png" alt="JSON / Data">
-              </div>
-              <span>JSON / Data</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/cloudscript.png" alt="CloudScript">
-              </div>
-              <span>CloudScript</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/server-api.png" alt="Server APIs">
-              </div>
-              <span>Server APIs</span>
-            </div>
-          </div>
-        </div>
-        <div class="visual-skill-group reveal">
-          <div class="visual-skill-heading">
-            <span>03</span>
-            <strong>UNITY & PRODUCTION</strong>
-          </div>
-          <div class="visual-skill-grid">
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/asset-bundling.png" alt="AssetBundles">
-              </div>
-              <span>AssetBundles</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/addressables.png" alt="Addressables">
-              </div>
-              <span>Addressables</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/ccd.png" alt="Cloud Content Delivery">
-              </div>
-              <span>Cloud Content Delivery</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/optimization.png" alt="Optimization">
-              </div>
-              <span>Optimization</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/urp.png" alt="URP">
-              </div>
-              <span>URP</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/shaders.png" alt="Shaders">
-              </div>
-              <span>Shaders</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/sprite-atlas.png" alt="Sprite Atlases">
-              </div>
-              <span>Sprite Atlases</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/git.png" alt="Git">
-              </div>
-              <span>Git</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/live-ops.png" alt="Live Operations">
-              </div>
-              <span>Live Operations</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/analytics.png" alt="Analytics">
-              </div>
-              <span>Analytics</span>
-            </div>
-          </div>
-        </div>
-        <div class="visual-skill-group reveal">
-          <div class="visual-skill-heading">
-            <span>04</span>
-            <strong>PLATFORMS & SERVICES</strong>
-          </div>
-          <div class="visual-skill-grid">
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/android.png" alt="Android">
-              </div>
-              <span>Android</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/ios.png" alt="iOS">
-              </div>
-              <span>iOS</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/steam.png" alt="PC / Steam">
-              </div>
-              <span>PC / Steam</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/webgl.png" alt="WebGL">
-              </div>
-              <span>WebGL</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/payments.png" alt="Payments">
-              </div>
-              <span>Payments</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/ads.png" alt="Ads">
-              </div>
-              <span>Ads</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/sdk.png" alt="SDK Integration">
-              </div>
-              <span>SDK Integration</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/database.png" alt="Database Management">
-              </div>
-              <span>Database Management</span>
-            </div>
-          </div>
-        </div>
-        <div class="visual-skill-group reveal">
-          <div class="visual-skill-heading">
-            <span>05</span>
-            <strong>GAME DESIGN</strong>
-          </div>
-          <div class="visual-skill-grid">
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/progression.png" alt="Progression">
-              </div>
-              <span>Progression</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/economy.png" alt="Economy">
-              </div>
-              <span>Economy</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/balancing.png" alt="Game Balancing">
-              </div>
-              <span>Game Balancing</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/level-design.png" alt="Level Design">
-              </div>
-              <span>Level Design</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/feedback.png" alt="Feedback Systems">
-              </div>
-              <span>Feedback Systems</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/monetization.png" alt="Monetization">
-              </div>
-              <span>Monetization</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/player-experience.png" alt="Player Experience">
-              </div>
-              <span>Player Experience</span>
-            </div>
-          </div>
-        </div>
-        <div class="visual-skill-group reveal">
-          <div class="visual-skill-heading">
-            <span>06</span>
-            <strong>CONTENT & STORYTELLING</strong>
-          </div>
-          <div class="visual-skill-grid">
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/script-writing.png" alt="Script Writing">
-              </div>
-              <span>Script Writing</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/research.png" alt="Research">
-              </div>
-              <span>Research</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/storytelling.png" alt="Storytelling">
-              </div>
-              <span>Storytelling</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/video-production.png" alt="Video Production">
-              </div>
-              <span>Video Production</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/davinci.png" alt="DaVinci Resolve">
-              </div>
-              <span>DaVinci Resolve</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/photoshop.png" alt="Photoshop">
-              </div>
-              <span>Photoshop</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/audacity.png" alt="Audio Editing">
-              </div>
-              <span>Audio Editing</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/seo.png" alt="SEO">
-              </div>
-              <span>SEO</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/social-media.png" alt="Social Strategy">
-              </div>
-              <span>Social Strategy</span>
-            </div>
-            <div class="visual-skill">
-              <div class="visual-skill-icon">
-                <img src="assets/images/skills/ugc.png" alt="UGC Content">
-              </div>
-              <span>UGC Content</span>
-            </div>
-          </div>
-        </div>
-      </div>
 
-      <div class="skills-note reveal">
-        <span>CORE</span>
-        <p>Gameplay Programming · Multiplayer · Backend Integration · Performance · Live Operations · Mobile · PC · Web</p>
+        <h3 class="rec-title reveal">What people say</h3>
+        <div class="recs">
+          <figure class="rec reveal" style="--i:0">
+            <blockquote>“I have seen Pratik's growth for 2 years and can definitely say that he does what he does best. He is a great team member to have for his core and hard-working nature as he continues to complete any tasks heading his way!”</blockquote>
+            <figcaption><b>Nilesh Sharma</b> Senior SDK Developer · managed Pratik directly</figcaption>
+          </figure>
+          <figure class="rec reveal" style="--i:1">
+            <blockquote>“Pratik is a rising star in the company. As the game developer, he effortlessly juggles feature implementation, bug-fixing, and research for user adaptability. I strongly recommend him due to his core strengths and hard work nature.”</blockquote>
+            <figcaption><b>Yogesh Lakhpatani</b> Product Manager · managed Pratik directly</figcaption>
+          </figure>
+        </div>
+        <a class="text-link rec-link reveal" href="https://www.linkedin.com/in/pratik-meshram-870180181/details/recommendations/" target="_blank" rel="noopener">Read all recommendations on LinkedIn ↗</a>
       </div>
     </section>
+    <div class="bridge" aria-hidden="true"><i></i></div>
 
-    <section id="game-design" class="section design-section">
-      <div class="section-heading reveal">
-        <div><p class="eyebrow">04 / GAME DESIGN</p><h2>Designing beyond<br><em>the mechanics.</em></h2></div>
-        <p class="section-intro">Selected game design documents and breakdowns exploring systems, combat feel, player psychology, camera design, onboarding and tutorial design.</p>
-      </div>
-      <div class="design-doc-grid">
-<a class="design-doc-card reveal" href="game-design/half-life-2.html">
-<div class="design-doc-image"><img src="assets/images/game-design/half-life-2/cover.webp" alt="Half-Life 2 Level Design" style="object-position:top"><span class="design-doc-number">01</span><span class="design-doc-open">VIEW SLIDES →</span></div>
-<div class="design-doc-body"><p class="design-doc-type">LEVEL DESIGN · GAME ANALYSIS</p><h3>Half-Life 2 Level Design</h3><p class="design-doc-description">Eight level design techniques from Half-Life 2, and what they teach about guiding players, pacing and storytelling without breaking immersion.</p>
-<div class="design-doc-tags"><span>LEVEL DESIGN</span><span>PLAYER GUIDANCE</span><span>PACING</span></div></div></a>
-<a class="design-doc-card reveal" href="game-design/echo-circuit.html">
-<div class="design-doc-image"><img src="assets/images/game-design/echo-circuit.jpg" alt="Echo Circuit"><span class="design-doc-number">02</span><span class="design-doc-open">VIEW GDD →</span></div>
-<div class="design-doc-body"><p class="design-doc-type">SYSTEM DESIGN · PUZZLE DESIGN</p><h3>Echo Circuit</h3><p class="design-doc-description">A single-player hybrid puzzle game built around repeating 20-second cycles. Past actions return as synchronized Echoes, allowing the player to build a team made entirely of previous versions of themselves.</p>
-<div class="design-doc-tags"><span>TIME LOOP</span><span>ECHO SYSTEM</span><span>PUZZLE DESIGN</span></div></div></a>
-<a class="design-doc-card reveal" href="game-design/combat-feel.html">
-<div class="design-doc-image"><img src="assets/images/game-design/combat-feel.jpg" alt="Combat Feel"><span class="design-doc-number">03</span><span class="design-doc-open">VIEW SLIDES →</span></div>
-<div class="design-doc-body"><p class="design-doc-type">COMBAT DESIGN · GAME FEEL</p><h3>Combat Feel</h3><p class="design-doc-description">Exploring responsiveness, timing, player feedback and impact design — and how movement, hit-stop, animation anticipation and sound combine to make combat feel satisfying and grounded.</p>
-<div class="design-doc-tags"><span>HIT STOP</span><span>FEEDBACK</span><span>RESPONSIVENESS</span></div></div></a>
-<a class="design-doc-card reveal" href="game-design/peak-end-rule.html">
-<div class="design-doc-image"><img src="assets/images/game-design/peak-end-rule.jpg" alt="Peak-End Rule"><span class="design-doc-number">04</span><span class="design-doc-open">VIEW SLIDES →</span></div>
-<div class="design-doc-body"><p class="design-doc-type">PLAYER PSYCHOLOGY · EXPERIENCE DESIGN</p><h3>Peak-End Rule</h3><p class="design-doc-description">A design breakdown of the Peak-End Rule and how memorable emotional peaks and strong endings can shape the way players remember an entire game experience.</p>
-<div class="design-doc-tags"><span>PSYCHOLOGY</span><span>MEMORY</span><span>PLAYER EXPERIENCE</span></div></div></a>
-<a class="design-doc-card reveal" href="game-design/ff7-camera.html">
-<div class="design-doc-image"><img src="assets/images/game-design/ff7-camera.jpg" alt="Final Fantasy VII & Camera Design"><span class="design-doc-number">05</span><span class="design-doc-open">VIEW SLIDES →</span></div>
-<div class="design-doc-body"><p class="design-doc-type">CAMERA DESIGN · GAME ANALYSIS</p><h3>Final Fantasy VII & Camera Design</h3><p class="design-doc-description">A game-design breakdown focused on how camera design can guide attention, frame gameplay and influence the player's experience of a scene.</p>
-<div class="design-doc-tags"><span>CAMERA</span><span>FRAMING</span><span>GAME ANALYSIS</span></div></div></a>
-<a class="design-doc-card reveal" href="game-design/game-design-rules.html">
-<div class="design-doc-image"><img src="assets/images/game-design/game-design-rules.jpg" alt="Game Design Rules"><span class="design-doc-number">06</span><span class="design-doc-open">VIEW SLIDES →</span></div>
-<div class="design-doc-body"><p class="design-doc-type">DESIGN PRINCIPLES · SYSTEM THINKING</p><h3>Game Design Rules</h3><p class="design-doc-description">A practical exploration of game-design principles and the rules that help create clearer, more readable and more engaging player experiences.</p>
-<div class="design-doc-tags"><span>DESIGN RULES</span><span>CLARITY</span><span>PLAYER EXPERIENCE</span></div></div></a>
-<a class="design-doc-card reveal" href="game-design/tutorial-design.html">
-<div class="design-doc-image"><img src="assets/images/game-design/tutorial-design.jpg" alt="Tutorial Design Rules"><span class="design-doc-number">07</span><span class="design-doc-open">VIEW SLIDES →</span></div>
-<div class="design-doc-body"><p class="design-doc-type">TUTORIAL DESIGN · UX DESIGN</p><h3>Tutorial Design Rules</h3><p class="design-doc-description">A breakdown of tutorial and onboarding design, focused on teaching mechanics clearly while preserving player agency, discovery and flow.</p>
-<div class="design-doc-tags"><span>ONBOARDING</span><span>UX</span><span>PLAYER LEARNING</span></div></div></a>
-</div>
-    </section>
-
-    <section id="youtube" class="section youtube-section">
-      <div class="section-heading reveal">
-        <div>
-          <p class="eyebrow">05 / YOUTUBE & CONTENT</p>
-          <h2>I also<br><em>tell stories.</em></h2>
+    <!-- 03 TOOLBOX — the technical workshop -->
+    <section class="chapter toolbox has-scene" id="skills" aria-labelledby="skills-title">
+      <div class="ch-bg"></div>
+      <div class="ch-fx"></div>
+      <svg class="blueprint" viewBox="0 0 400 220" aria-hidden="true"><rect x="10" y="10" width="160" height="96"/><path d="M10 34h160M30 58h60M30 74h100M30 90h40"/><rect x="220" y="30" width="150" height="110"/><circle cx="295" cy="85" r="34"/><path d="M261 85h68M295 51v68M170 58h50M120 106v70h190v-36"/><circle cx="120" cy="176" r="5"/><circle cx="310" cy="140" r="5"/></svg>
+      <div class="ch-inner">
+        <div class="ch-top">
+        <header class="ch-head reveal">
+          <span class="ch-num" aria-hidden="true">03</span>
+          <div><h2 id="skills-title">My toolbox</h2><p>Tools, tech and skills I use to build, ship and operate games.</p></div>
+        </header>
+          <div class="ch-char scene" data-speed="0.08" data-glyphs="&lt;/&gt;{}⚙01"><span class="float" style="--img:url('assets/images/home/mohit-technician.webp');--gx:36%;--gy:56%;--gc:rgba(150,195,255,.5)"><span class="glow" aria-hidden="true"></span><img src="assets/images/home/mohit-technician.webp" width="1000" height="966" alt="" loading="lazy"></span></div>
         </div>
-        <p class="section-intro">
-          Selected videos from my content work across games, anime, psychology,
-          philosophy and storytelling.
-        </p>
-      </div>
 
-      <div class="youtube-thumbnail-grid">
+        <div class="tool-grid">
+          <div class="tool reveal" style="--i:0">
+            <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9h4M8 7v4M15 10h.01M18 9h.01"/><path d="M7 5h10a5 5 0 0 1 4.9 6l-.9 4.6A2.5 2.5 0 0 1 16.6 17L15 15H9l-1.6 2a2.5 2.5 0 0 1-4.4-1.4L2.1 11A5 5 0 0 1 7 5Z"/></svg>Game Development</h3>
+            <ul>
+              <li class="core"><img src="assets/images/skills/unity.png" alt="">Unity (6+ years)<span class="core-tag">Core</span></li>
+              <li class="core"><img src="assets/images/skills/csharp.png" alt="">C# (Advanced)<span class="core-tag">Core</span></li>
+              <li><img src="assets/images/skills/oop-solid.svg" alt="">OOP &amp; SOLID</li>
+              <li><img src="assets/images/skills/design-patterns.png" alt="">Design Patterns</li>
+              <li><img src="assets/images/skills/state-machine.png" alt="">State Machines</li>
+              <li><img src="assets/images/skills/scriptableobjects.svg" alt="">ScriptableObjects</li>
+              <li class="extra"><img src="assets/images/skills/debugging.png" alt="">Debugging &amp; Profiling</li>
+              <li class="extra"><img src="assets/images/skills/optimization.png" alt="">Performance Optimization</li>
+              <li class="extra"><img src="assets/images/skills/rapid-prototyping.svg" alt="">Rapid Prototyping</li>
+              <li class="extra"><img src="assets/images/skills/ar-vr.svg" alt="">AR/VR</li>
+              <li class="extra"><img src="assets/images/skills/godot.svg" alt="">Godot</li>
+              <li class="extra"><img src="assets/images/skills/procedural-generation.svg" alt="">Procedural Generation</li>
+              <li class="extra"><img src="assets/images/skills/ecs-dots.svg" alt="">ECS / DOTS</li>
+              <li class="extra"><img src="assets/images/skills/gamemaker.svg" alt="">GameMaker</li>
+              <li class="extra"><img src="assets/images/skills/data-structures.svg" alt="">Data Structures</li>
+              <li class="extra"><img src="assets/images/skills/android-studio.svg" alt="">Android Studio</li>
+              <li class="extra"><img src="assets/images/skills/math-physics.svg" alt="">Math &amp; Physics</li>
+            </ul>
+          </div>
+          <div class="tool reveal" style="--i:1">
+            <h3><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="5" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="m8.2 10.8 7.6-4.6M8.2 13.2l7.6 4.6"/></svg>Multiplayer &amp; Backend</h3>
+            <ul>
+              <li class="core"><img src="assets/images/skills/photon.png" alt="">Photon Fusion 2<span class="core-tag">Core</span></li>
+              <li><img src="assets/images/skills/netcode.png" alt="">Netcode for GameObjects</li>
+              <li class="core"><img src="assets/images/skills/playfab.png" alt="">PlayFab (Backend, Economy)<span class="core-tag">Core</span></li>
+              <li class="core"><img src="assets/images/skills/firebase.png" alt="">Firebase (Auth, Storage)<span class="core-tag">Core</span></li>
+              <li><img src="assets/images/skills/rest-api.png" alt="">REST APIs</li>
+              <li><img src="assets/images/skills/json.png" alt="">JSON / Data</li>
+              <li class="extra"><img src="assets/images/skills/cloudscript.png" alt="">CloudScript</li>
+              <li class="extra"><img src="assets/images/skills/server-api.png" alt="">Server APIs</li>
+            </ul>
+          </div>
+          <div class="tool reveal" style="--i:2">
+            <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 21 7v10l-9 5-9-5V7Z"/><path d="M12 12 21 7M12 12v10M12 12 3 7"/></svg>Unity &amp; Production</h3>
+            <ul>
+              <li><img src="assets/images/skills/addressables.png" alt="">AssetBundles &amp; Addressables</li>
+              <li><img src="assets/images/skills/ccd.png" alt="">Unity CCD &amp; DevOps</li>
+              <li><img src="assets/images/skills/urp.png" alt="">URP &amp; Shaders</li>
+              <li><img src="assets/images/skills/sprite-atlas.png" alt="">Sprite Atlases</li>
+              <li><img src="assets/images/skills/git.png" alt="">Git &amp; Version Control</li>
+              <li><img src="assets/images/skills/analytics.png" alt="">Analytics</li>
+              <li class="extra"><img src="assets/images/skills/live-ops.png" alt="">Live Operations</li>
+              <li class="extra"><img src="assets/images/skills/optimization.png" alt="">Optimization</li>
+            </ul>
+          </div>
+          <div class="tool reveal" style="--i:3">
+            <h3><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>Platforms &amp; Services</h3>
+            <ul>
+              <li><img src="assets/images/skills/android.png" alt="">Android (Play Store)</li>
+              <li><img src="assets/images/skills/ios.png" alt="">iOS (App Store)</li>
+              <li><img src="assets/images/skills/steam.png" alt="">PC / Steam</li>
+              <li><img src="assets/images/skills/webgl.png" alt="">WebGL / Web Games</li>
+              <li><img src="assets/images/skills/payments.png" alt="">Payments &amp; IAP</li>
+              <li><img src="assets/images/skills/ads.png" alt="">Ads &amp; SDK Integrations</li>
+              <li class="extra"><img src="assets/images/skills/database.png" alt="">Database Management</li>
+            </ul>
+          </div>
+          <div class="tool reveal" style="--i:4">
+            <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16Z"/><path d="m13.5 6.5 4 4"/></svg>Game Design</h3>
+            <ul>
+              <li class="core"><img src="assets/images/skills/game-systems.png" alt="">Systems Design<span class="core-tag">Core</span></li>
+              <li class="core"><img src="assets/images/skills/combat-design.png" alt="">Combat Design<span class="core-tag">Core</span></li>
+              <li><img src="assets/images/skills/level-design.png" alt="">Level Design</li>
+              <li><img src="assets/images/skills/progression.png" alt="">Progression &amp; Economy</li>
+              <li><img src="assets/images/skills/feedback.png" alt="">Game Feel &amp; Feedback</li>
+              <li><img src="assets/images/skills/player-experience.png" alt="">Player Psychology</li>
+              <li class="extra"><img src="assets/images/skills/balancing.png" alt="">Game Balancing</li>
+              <li class="extra"><img src="assets/images/skills/monetization.png" alt="">Monetization</li>
+            </ul>
+          </div>
+          <div class="tool reveal" style="--i:5">
+            <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5c3-1 6-1 9 1v14c-3-2-6-2-9-1Z"/><path d="M21 5c-3-1-6-1-9 1v14c3-2 6-2 9-1Z"/></svg>Content &amp; Storytelling</h3>
+            <ul>
+              <li class="core"><img src="assets/images/skills/script-writing.png" alt="">Script Writing<span class="core-tag">Core</span></li>
+              <li><img src="assets/images/skills/storytelling.png" alt="">Narrative Design</li>
+              <li><img src="assets/images/skills/video-production.png" alt="">YouTube Content (Essays)</li>
+              <li><img src="assets/images/skills/research.png" alt="">Game &amp; Anime Analysis</li>
+              <li><img src="assets/images/skills/script-writing.png" alt="">Book Writing</li>
+              <li><img src="assets/images/skills/davinci.png" alt="">DaVinci Resolve</li>
+              <li class="extra"><img src="assets/images/skills/photoshop.png" alt="">Photoshop</li>
+              <li class="extra"><img src="assets/images/skills/audacity.png" alt="">Audio Editing</li>
+              <li class="extra"><img src="assets/images/skills/seo.png" alt="">SEO</li>
+              <li class="extra"><img src="assets/images/skills/social-media.png" alt="">Social Strategy</li>
+            </ul>
+          </div>
+        </div>
 
-        <!-- VIDEO 01 -->
-        <a class="youtube-thumbnail-card reveal"
-           href="https://www.youtube.com/watch?v=5UZD4K3c3jY&t=2s"
-           target="_blank"
-           rel="noopener">
-          <div class="youtube-thumbnail">
-            <img src="assets/images/youtube/video-01.jpg" alt="YouTube video 1 thumbnail">
-            <span class="youtube-play">▶</span>
-            <span class="youtube-index">01</span>
-          </div>
-          <div class="youtube-thumbnail-info">
-            <p>FEATURED VIDEO</p>
-            <h3>Art of Parry</h3>
-          </div>
-        </a>
-
-        <!-- VIDEO 02 -->
-        <a class="youtube-thumbnail-card reveal"
-           href="https://www.youtube.com/watch?v=DZqANCWVUKQ&t=55s"
-           target="_blank"
-           rel="noopener">
-          <div class="youtube-thumbnail">
-            <img src="assets/images/youtube/video-02.jpg" alt="YouTube video 2 thumbnail">
-            <span class="youtube-play">▶</span>
-            <span class="youtube-index">02</span>
-          </div>
-          <div class="youtube-thumbnail-info">
-            <p>FEATURED VIDEO</p>
-            <h3>40 Second Rule</h3>
-          </div>
-        </a>
-
-        <!-- VIDEO 03 -->
-        <a class="youtube-thumbnail-card reveal"
-           href="https://www.youtube.com/watch?v=xIN51NkPIk0&t=683s"
-           target="_blank"
-           rel="noopener">
-          <div class="youtube-thumbnail">
-            <img src="assets/images/youtube/video-03.jpg" alt="YouTube video 3 thumbnail">
-            <span class="youtube-play">▶</span>
-            <span class="youtube-index">03</span>
-          </div>
-          <div class="youtube-thumbnail-info">
-            <p>FEATURED VIDEO</p>
-            <h3>How Games Make "Walking" Interesting</h3>
-          </div>
-        </a>
-
-        <!-- VIDEO 04 -->
-        <a class="youtube-thumbnail-card reveal"
-           href="https://www.youtube.com/watch?v=ckfR1rfvNg4&t=221s"
-           target="_blank"
-           rel="noopener">
-          <div class="youtube-thumbnail">
-            <img src="assets/images/youtube/video-04.jpg" alt="YouTube video 4 thumbnail">
-            <span class="youtube-play">▶</span>
-            <span class="youtube-index">04</span>
-          </div>
-          <div class="youtube-thumbnail-info">
-            <p>FEATURED VIDEO</p>
-            <h3>Power of Time in Games & Anime</h3>
-          </div>
-        </a>
-
-        <!-- VIDEO 05 -->
-        <a class="youtube-thumbnail-card reveal"
-           href="https://www.youtube.com/watch?v=ejVkWKLg6dY&t=29s5"
-           target="_blank"
-           rel="noopener">
-          <div class="youtube-thumbnail">
-            <img src="assets/images/youtube/video-05.jpg" alt="YouTube video 5 thumbnail">
-            <span class="youtube-play">▶</span>
-            <span class="youtube-index">05</span>
-          </div>
-          <div class="youtube-thumbnail-info">
-            <p>FEATURED VIDEO</p>
-            <h3>Why Games are no Longer Fun</h3>
-          </div>
-        </a>
-
-      </div>
-
-      <div class="youtube-footer reveal">
-        <span>MORE ON THE CHANNEL</span>
-        <a href="https://www.youtube.com/@BlazeGameTalk007/videos" target="_blank" rel="noopener">
-          VISIT YOUTUBE <span>↗</span>
-        </a>
+        <p class="core-note reveal"><b>CORE</b> Gameplay Programming · Multiplayer · Backend Integration · Performance · Live Operations · Mobile · PC · Web</p>
       </div>
     </section>
+    <div class="bridge" aria-hidden="true"><i></i></div>
 
-    <section id="contact" class="section contact-section">
-      <p class="eyebrow reveal">05 / CONTACT</p>
-      <h2 class="reveal">Have a game<br>in mind?</h2>
-      <p class="contact-copy reveal">I'm open to game development opportunities, interesting projects and conversations about making games.</p>
-      <a class="contact-email reveal" href="mailto:pratikls007@gmail.com">YOUR_EMAIL@example.com <span>↗</span></a>
-      <div class="socials reveal">
-        <a href="https://github.com/YOUR_GITHUB" target="_blank" rel="noreferrer">GitHub ↗</a>
-        <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
-        <a href="https://www.youtube.com/@BlazeGameTalk007/videos" target="_blank" rel="noreferrer">YouTube ↗</a>
+    <!-- 04 GAME DESIGN — the parchment design lab -->
+    <section class="chapter design has-scene" id="game-design" aria-labelledby="design-title">
+      <div class="ch-bg"></div>
+      <div class="ch-inner">
+        <div class="ch-top">
+        <header class="ch-head reveal">
+          <span class="ch-num" aria-hidden="true">04</span>
+          <div><h2 id="design-title">Designing beyond the mechanics</h2><p>Design documents, research and breakdowns on systems, game feel and player psychology — how players think, feel and remember.</p></div>
+        </header>
+          <div class="ch-char scene" data-speed="0.08" data-glyphs="✦◇△○✧"><svg class="magic-circle" viewBox="0 0 400 400" aria-hidden="true">
+        <g class="spin">
+          <circle class="draw" style="--len:1200" cx="200" cy="200" r="190"/>
+          <circle class="draw" style="--len:1100" cx="200" cy="200" r="172" stroke-dasharray="2 8"/>
+          <path class="draw" style="--len:1300" d="M200 28 349 286H51Z"/>
+          <path class="draw" style="--len:1300" d="M200 372 51 114h298Z"/>
+        </g>
+        <g class="spin-r">
+          <circle class="draw" style="--len:800" cx="200" cy="200" r="120"/>
+          <path class="draw" style="--len:1000" d="M200 80 320 200 200 320 80 200Z"/>
+          <circle class="draw" style="--len:400" cx="200" cy="200" r="58"/>
+          <path class="draw" style="--len:600" d="M200 10v380M10 200h380"/>
+        </g>
+      </svg><span class="float" style="--img:url('assets/images/home/mohit-designer.webp');--gx:74%;--gy:60%;--gc:rgba(255,200,90,.7)"><span class="glow" aria-hidden="true"></span><img src="assets/images/home/mohit-designer.webp" width="768" height="512" alt="" loading="lazy"></span></div>
+        </div>
+
+        <div class="gdd-grid">
+          <a class="gdd reveal" style="--i:0" href="game-design/half-life-2.html">
+            <div class="gdd-img"><img src="assets/images/home/gd-half-life-2.webp" alt="" loading="lazy"></div>
+            <h3>Half-Life 2 Level Design</h3><p>Eight techniques for guiding players, pacing and storytelling without breaking immersion.</p>
+            <div class="gdd-foot"><span class="gdd-tag">Level Design</span><span class="gdd-open">Slides →</span></div></a>
+          <a class="gdd reveal" style="--i:1" href="game-design/echo-circuit.html">
+            <div class="gdd-img"><img src="assets/images/home/gd-echo-circuit.webp" alt="" loading="lazy"></div>
+            <h3>Echo Circuit <small>(Game Concept)</small></h3><p>A puzzle game built on 20-second loops where past actions return as Echoes.</p>
+            <div class="gdd-foot"><span class="gdd-tag">System Design</span><span class="gdd-open">GDD →</span></div></a>
+          <a class="gdd reveal" style="--i:2" href="game-design/combat-feel.html">
+            <div class="gdd-img"><img src="assets/images/home/gd-combat-feel.webp" alt="" loading="lazy">
+              <div class="gdd-diagram" aria-hidden="true"><svg viewBox="0 0 240 120">
+                <text x="8" y="16">HIT STOP TIMING</text>
+                <path d="M10 92h220"/>
+                <path class="line" d="M10 92 L60 92 L70 36 L70 36 L118 36 L128 92 L230 92"/>
+                <path d="M70 102v-6M118 102v-6"/><text x="74" y="114">0.1s freeze</text>
+                <text x="12" y="84">input</text><text x="140" y="84">recover</text>
+              </svg></div></div>
+            <h3>Combat Feel Design</h3><p>How hit flash, hit stop, knockback, shake and sound make attacks feel powerful.</p>
+            <div class="gdd-foot"><span class="gdd-tag">Combat Design</span><span class="gdd-open">Slides →</span></div></a>
+          <a class="gdd reveal" style="--i:3" href="game-design/peak-end-rule.html">
+            <div class="gdd-img"><img src="assets/images/home/gd-peak-end-rule.webp" alt="" loading="lazy">
+              <div class="gdd-diagram" aria-hidden="true"><svg viewBox="0 0 240 120">
+                <text x="8" y="16">PLAYER MEMORY</text>
+                <path d="M10 104h220M10 104V24"/>
+                <path class="line" d="M12 90 C40 86 50 70 70 76 S100 30 118 28 S140 84 162 80 S200 60 226 44"/>
+                <circle cx="118" cy="28" r="4"/><circle cx="226" cy="44" r="4"/>
+                <text x="104" y="48">peak</text><text x="200" y="66">end</text>
+              </svg></div></div>
+            <h3>Peak-End Rule in Games</h3><p>Why players judge a game by its strongest moment and its ending.</p>
+            <div class="gdd-foot"><span class="gdd-tag">Player Psychology</span><span class="gdd-open">Slides →</span></div></a>
+          <a class="gdd reveal" style="--i:4" href="game-design/ff7-camera.html">
+            <div class="gdd-img"><img src="assets/images/home/gd-ff7-camera.webp" alt="" loading="lazy"></div>
+            <h3>Final Fantasy VII &amp; Camera Design</h3><p>How fixed cameras guided attention and gave every area its own identity.</p>
+            <div class="gdd-foot"><span class="gdd-tag">Camera Design</span><span class="gdd-open">Slides →</span></div></a>
+          <a class="gdd reveal" style="--i:5" href="game-design/game-design-rules.html">
+            <div class="gdd-img"><img src="assets/images/home/gd-game-design-rules.webp" alt="" loading="lazy"></div>
+            <h3>Game Design Rules</h3><p>Four rules for clearer, more readable games and failure that teaches.</p>
+            <div class="gdd-foot"><span class="gdd-tag">Game Design</span><span class="gdd-open">Slides →</span></div></a>
+          <a class="gdd reveal" style="--i:6" href="game-design/tutorial-design.html">
+            <div class="gdd-img"><img src="assets/images/home/gd-tutorial-design.webp" alt="" loading="lazy"></div>
+            <h3>Tutorial Design Rules</h3><p>Teaching through play: gradual mechanics, clarity and familiar interactions.</p>
+            <div class="gdd-foot"><span class="gdd-tag">UX Design</span><span class="gdd-open">Slides →</span></div></a>
+        </div>
+      </div>
+    </section>
+    <div class="bridge" aria-hidden="true"><i></i></div>
+
+    <!-- 05 STORIES — YouTube -->
+    <section class="chapter stories has-scene" id="youtube" aria-labelledby="yt-title">
+      <div class="ch-bg"></div>
+      <div class="film top" aria-hidden="true"></div>
+      <div class="film bottom" aria-hidden="true"></div>
+      <div class="ch-inner">
+        <div class="ch-top">
+        <header class="ch-head reveal">
+          <span class="ch-num" aria-hidden="true">05</span>
+          <div><h2 id="yt-title">I also tell stories</h2><p>Game essays, breakdowns and longer thoughts on games, anime and stories.</p></div>
+        </header>
+          <div class="ch-char scene" data-speed="0.08" data-glyphs="♪▶✦♫"><span class="float" style="--img:url('assets/images/home/mohit-storyteller.webp');--gx:86%;--gy:64%;--gc:rgba(255,80,80,.45)"><span class="glow" aria-hidden="true"></span><img src="assets/images/home/mohit-storyteller.webp" width="735" height="512" alt="" loading="lazy"></span></div>
+        </div>
+        <div class="stories-top reveal">
+          <p class="yt-label"><svg viewBox="0 0 34 24" aria-hidden="true"><rect width="34" height="24" rx="6" fill="#e21d1d"/><path d="M13 7v10l9-5Z" fill="#fff"/></svg>YouTube Highlights</p>
+          <a class="btn btn-ghost" href="https://www.youtube.com/@BlazeGameTalk007/videos" target="_blank" rel="noopener">Visit channel: BlazeGameTalk <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+        <div class="yt-grid">
+          <a class="yt reveal" style="--i:0" href="https://www.youtube.com/watch?v=5UZD4K3c3jY&amp;t=2s" target="_blank" rel="noopener"><div class="yt-thumb"><img src="assets/images/home/yt-01.webp" width="640" height="360" alt="" loading="lazy"><span class="yt-play" aria-hidden="true"></span></div><h3>The Art of Parry</h3></a>
+          <a class="yt reveal" style="--i:1" href="https://www.youtube.com/watch?v=DZqANCWVUKQ&amp;t=55s" target="_blank" rel="noopener"><div class="yt-thumb"><img src="assets/images/home/yt-02.webp" width="640" height="360" alt="" loading="lazy"><span class="yt-play" aria-hidden="true"></span></div><h3>The 40 Second Rule</h3></a>
+          <a class="yt reveal" style="--i:2" href="https://www.youtube.com/watch?v=xIN51NkPIk0&amp;t=683s" target="_blank" rel="noopener"><div class="yt-thumb"><img src="assets/images/home/yt-03.webp" width="640" height="360" alt="" loading="lazy"><span class="yt-play" aria-hidden="true"></span></div><h3>How Games Make Walking Interesting</h3></a>
+          <a class="yt reveal" style="--i:3" href="https://www.youtube.com/watch?v=ckfR1rfvNg4&amp;t=221s" target="_blank" rel="noopener"><div class="yt-thumb"><img src="assets/images/home/yt-04.webp" width="640" height="360" alt="" loading="lazy"><span class="yt-play" aria-hidden="true"></span></div><h3>The Power of Time in Games &amp; Anime</h3></a>
+          <a class="yt reveal" style="--i:4" href="https://www.youtube.com/watch?v=ejVkWKLg6dY&amp;t=29s" target="_blank" rel="noopener"><div class="yt-thumb"><img src="assets/images/home/yt-05.webp" width="640" height="360" alt="" loading="lazy"><span class="yt-play" aria-hidden="true"></span></div><h3>Why Games Are No Longer Fun</h3></a>
+        </div>
+      </div>
+    </section>
+    <div class="bridge" aria-hidden="true"><i></i></div>
+
+    <!-- 05 BOOK — the author -->
+    <section class="chapter book" id="book" aria-labelledby="book-title">
+      <div class="ch-bg"></div>
+      <div class="candle" aria-hidden="true"></div>
+      <svg class="manuscript" viewBox="0 0 1200 220" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40c80-10 160 10 240 0s160-12 240 0 160 10 240 0 160-10 240 0 160 8 240 0M0 100c90 8 170-8 260 0s170 10 260 0 170-8 260 0 170 10 260 0 100-6 160 0M0 160c70-8 150 8 230 0s160-10 240 0 170 8 250 0 160-8 240 0 160 8 240 0"/></svg>
+      <div class="ch-inner book-layout">
+        <div class="book-card reveal">
+          <a class="cover" href="https://www.amazon.in/dp/9379033222" target="_blank" rel="noopener" aria-label="K se Kanha on Amazon"><img src="assets/images/home/book-k-se-kanha.webp" width="480" height="720" alt="Cover of K se Kanha by Pratik Meshram: a sketched mother holding a sleeping child, with flowers in her hair" loading="lazy"></a>
+          <div class="book-copy">
+            <h2 id="book-title">K se Kanha</h2>
+            <p class="badge">A NOVEL BY PRATIK MESHRAM</p>
+            <p class="book-tagline">A mix of psychology and human beauty.</p>
+            <p>Sanchev, a handsome man, spends his life trying to understand humanity. He is an artist who can make people laugh, make them cry and touch their hearts with his stories. Yet in that very search, he slowly drifts away from it — using people, and women, in every wrong way for his own desires, selfishness and greed.</p>
+            <a class="text-link more-link" href="https://play.google.com/store/books/details?id=TRQFEgAAQBAJ" target="_blank" rel="noopener">Find out more about the story ↗</a>
+            <p class="book-meta">Published by Writer's Pocket · 2026</p>
+            <div class="book-links">
+              <a class="btn btn-gold" href="https://www.amazon.in/dp/9379033222" target="_blank" rel="noopener">Buy on Amazon <span class="arrow" aria-hidden="true">↗</span></a>
+              <a class="text-link" href="https://dl.flipkart.com/s/ngP4kONNNN" target="_blank" rel="noopener">Flipkart ↗</a>
+              <a class="text-link" href="https://play.google.com/store/books/details?id=TRQFEgAAQBAJ" target="_blank" rel="noopener">Google Play Books ↗</a>
+            </div>
+          </div>
+        </div>
+        <div class="ch-char scene" data-glyphs="✦·✧"><span class="float" style="--img:url('assets/images/home/mohit-author.webp');--gx:84%;--gy:44%;--gc:rgba(255,180,80,.6)"><span class="glow" aria-hidden="true"></span><img src="assets/images/home/mohit-author.webp" width="768" height="512" alt="" loading="lazy"></span></div>
+      </div>
+    </section>
+    <div class="bridge" aria-hidden="true"><i></i></div>
+
+    <!-- 06 ABOUT — who I am, what I can help with, how to reach me -->
+    <section class="chapter about" id="about" aria-labelledby="about-title">
+      <div class="ch-bg"></div>
+      <div class="ch-inner about-grid">
+        <figure class="about-portrait reveal">
+          <img class="about-photo" src="assets/images/home/pratik-about.webp" width="900" height="838" alt="Pratik Meshram" loading="lazy">
+        </figure>
+
+        <div class="about-main">
+          <header class="ch-head reveal">
+            <span class="ch-num" aria-hidden="true">06</span>
+            <div><h2 id="about-title">About me</h2><p>Game developer, game designer, writer and content creator, based in India.</p></div>
+          </header>
+
+          <div class="about-text reveal" data-about-summary>
+            <p>I'm a game developer and game designer with 6+ years of making mobile and PC games in Unity and C# — gameplay programming, multiplayer, backend, monetization, live operations and performance.</p>
+            <p>I came to games from mechanical engineering, pulled by one question: why do some games stay with us? That curiosity still drives my work, from systems and combat feel to level design and player psychology.</p>
+            <p>Beyond development, I explore game design, storytelling and psychology on my YouTube channel, <em>BlazeGameTalk</em>, and I write fiction — my novel <em>K se Kanha</em> is out now.</p>
+          </div>
+
+          <h3 class="about-sub reveal">What I can help with</h3>
+          <div class="services">
+            <article class="service reveal" style="--i:0">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9h4M8 7v4M15 10h.01M18 9h.01"/><path d="M7 5h10a5 5 0 0 1 4.9 6l-.9 4.6A2.5 2.5 0 0 1 16.6 17L15 15H9l-1.6 2a2.5 2.5 0 0 1-4.4-1.4L2.1 11A5 5 0 0 1 7 5Z"/></svg>
+              <h4>Game development</h4>
+              <p>Unity gameplay programming, multiplayer with Photon Fusion, backend (PlayFab, Firebase), SDKs, payments and live ops — for mobile, PC/Steam and web.</p>
+            </article>
+            <article class="service reveal" style="--i:1">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16Z"/><path d="m13.5 6.5 4 4"/></svg>
+              <h4>Game design</h4>
+              <p>Systems and combat design, level design, economy and progression, game feel and clear design documents (GDDs).</p>
+            </article>
+            <article class="service reveal" style="--i:2">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4c-6 0-11 4-13 11l-2 5 4-3c6-1 10-6 11-13Z"/><path d="M9 17c1-4 4-7 8-9"/></svg>
+              <h4>Writing</h4>
+              <p>Game narrative and scripts, video-essay scripts, articles and long-form fiction.</p>
+            </article>
+            <article class="service reveal" style="--i:3">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="3"/><path d="m10 9 5 3-5 3Z"/></svg>
+              <h4>Content creation</h4>
+              <p>Game and anime analysis videos — research, scripting, voice-over and editing — for my channel or yours.</p>
+            </article>
+          </div>
+
+          <div class="contact-box reveal" id="contact">
+            <div class="contact-head">
+              <h3>Let's talk</h3>
+              <p>Need a game built, a system designed, or a story told? Send me a message.</p>
+            </div>
+            <div class="email-row">
+              <a class="btn btn-gold" href="mailto:pratikls007@gmail.com">Email me <span class="arrow" aria-hidden="true">→</span></a>
+              <button class="copy-email" type="button" data-email="pratikls007@gmail.com">pratikls007@gmail.com <span>Copy</span></button>
+            </div>
+            <ul class="connect">
+              <li><a href="https://www.linkedin.com/in/pratik-meshram-870180181/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 3.5A2.2 2.2 0 1 1 5.2 7.9a2.2 2.2 0 0 1 0-4.4ZM3.3 9.5h3.8v11.2H3.3V9.5Zm6.1 0H13v1.53h.05c.5-.94 1.72-1.93 3.54-1.93 3.78 0 4.48 2.49 4.48 5.73v5.87h-3.76v-5.2c0-1.24-.02-2.84-1.73-2.84-1.74 0-2 1.36-2 2.75v5.29H9.4V9.5Z"/></svg>LinkedIn</a></li>
+              <li><a href="https://www.youtube.com/@BlazeGameTalk007/videos" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.2 6.2a3 3 0 0 0-2.1-2.12C19.25 3.6 12 3.6 12 3.6s-7.25 0-9.1.48A3 3 0 0 0 .8 6.2 31 31 0 0 0 .32 12a31 31 0 0 0 .48 5.8 3 3 0 0 0 2.1 2.12c1.85.48 9.1.48 9.1.48s7.25 0 9.1-.48a3 3 0 0 0 2.1-2.12 31 31 0 0 0 .48-5.8 31 31 0 0 0-.48-5.8ZM9.6 15.8V8.2l6.4 3.8-6.4 3.8Z"/></svg>YouTube</a></li>
+              <li><a href="https://github.com/Blazeace007" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2 0-.3-.5-1.5.2-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1.1.9 2.2v3.3c0 .3.1.7.8.6A12 12 0 0 0 12 .3Z"/></svg>GitHub</a></li>
+              <li><a href="https://blazeace.itch.io/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16l3 5v2a3 3 0 0 1-5 2 3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-5-2V8Zm-1 10.5a4.5 4.5 0 0 0 3 .5V21h12v-7a4.5 4.5 0 0 0 3-.5V22H3ZM10 15l2 2 2-2v4h-4Z"/></svg>itch.io</a></li>
+              <li><a href="tel:+919479052332"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 2.5h3.1l1.5 5-1.9 1.7a15.7 15.7 0 0 0 5.5 5.5l1.7-1.9 5 1.5v3.1c0 1-.8 1.8-1.8 1.8C10.8 19.2 4.8 13.2 4.8 4.3c0-1-.8-1.8-1.8-1.8Z"/></svg>Phone</a></li>
+            </ul>
+            <a class="text-link resume-link" href="assets/Pratik_Meshram_Latest_Resume.pdf" download="Pratik_Meshram_Latest_Resume.pdf">Download resume ↓</a>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer>
-    <span>© 2026 PRATIK MESHRAM</span>
-    <span>BUILT WITH UNITY ENERGY &amp; JAVASCRIPT</span>
+  <footer class="site-footer">
+    <div class="foot-grid">
+      <a class="brand" href="#top" aria-label="Back to top"><span class="brand-mark" aria-hidden="true">P<span>M</span></span><span class="brand-name">PRATIK MESHRAM</span></a>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Pratik Meshram</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="home.js" defer></script>
 </body>
 </html>
