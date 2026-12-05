@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270"><rect width="480" height="270" fill="#0b0b0b"/>
+<path d="M300 0h180v270H220z" fill="#e0141e"/><path d="M270 0h22l-80 270h-22z" fill="#fff"/>
+<g transform="rotate(-5 240 140)">
+<rect x="56" y="44" width="368" height="190" fill="none" stroke="#fff" stroke-width="12"/>
+<path d="M62 100h356" stroke="#fff" stroke-width="8"/>
+<g stroke="#8a8a8a" stroke-width="4"><path d="M100 50v178M160 50v178M220 50v178M280 50v178M340 50v178M390 50v178"/></g>
+<g fill="#fff" stroke="#0b0b0b" stroke-width="4">
+ <path d="M80 62l20-10 20 10-20 10z"/><path d="M140 82l20-10 20 10-20 10z"/><path d="M200 62l20-10 20 10-20 10z"/><path d="M260 82l20-10 20 10-20 10z"/><path d="M320 62l20-10 20 10-20 10z"/><path d="M370 82l20-10 20 10-20 10z"/>
+</g>
+<g fill="#e0141e" stroke="#0b0b0b" stroke-width="4">
+ <path d="M80 118l20-10 20 10-20 10z"/><path d="M80 140l20-10 20 10-20 10z"/><path d="M80 190l20-10 20 10-20 10z"/><path d="M80 212l20-10 20 10-20 10z"/>
+ <path d="M140 118l20-10 20 10-20 10z"/><path d="M140 168l20-10 20 10-20 10z"/><path d="M140 190l20-10 20 10-20 10z"/><path d="M140 212l20-10 20 10-20 10z"/>
+ <path d="M200 118l20-10 20 10-20 10z"/><path d="M200 140l20-10 20 10-20 10z"/><path d="M200 162l20-10 20 10-20 10z"/><path d="M200 212l20-10 20 10-20 10z"/>
+ <path d="M260 146l20-10 20 10-20 10z"/><path d="M260 168l20-10 20 10-20 10z"/><path d="M260 190l20-10 20 10-20 10z"/><path d="M260 212l20-10 20 10-20 10z"/>
+ <path d="M320 118l20-10 20 10-20 10z"/><path d="M320 190l20-10 20 10-20 10z"/><path d="M320 212l20-10 20 10-20 10z"/><path d="M320 168l20-10 20 10-20 10z"/>
+ <path d="M370 118l20-10 20 10-20 10z"/><path d="M370 140l20-10 20 10-20 10z"/><path d="M370 162l20-10 20 10-20 10z"/><path d="M370 212l20-10 20 10-20 10z"/>
+</g></g>
+<g fill="#fff"><path d="M446 34l6 14 14 6-14 6-6 14-6-14-14-6 14-6z"/><path d="M30 230l4 9 9 4-9 4-4 9-4-9-9-4 9-4z"/></g>
+</svg>

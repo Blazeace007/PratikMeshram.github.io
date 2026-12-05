@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270"><rect width="480" height="270" fill="#fff"/>
+<path d="M0 0h300L200 270H0z" fill="#e0141e"/><path d="M286 0h30L216 270h-30z" fill="#0b0b0b"/>
+<g font-family="Anton, Impact, 'Arial Black', sans-serif" text-anchor="middle" stroke="#0b0b0b" stroke-width="10" paint-order="stroke">
+ <text x="70" y="110" font-size="96" fill="#fff" transform="rotate(-10 70 80)">+</text>
+ <text x="176" y="96" font-size="80" fill="#fff" transform="rotate(8 176 70)">÷</text>
+ <text x="90" y="226" font-size="90" fill="#fff" transform="rotate(6 90 190)">×</text>
+ <text x="196" y="222" font-size="100" fill="#fff" transform="rotate(-8 196 190)">−</text>
+</g>
+<g font-family="Anton, Impact, 'Arial Black', sans-serif" font-style="italic" text-anchor="middle">
+ <rect x="268" y="74" width="186" height="120" fill="#0b0b0b" transform="rotate(-4 360 134)"/>
+ <text x="360" y="128" font-size="44" fill="#fff" transform="rotate(-4 360 134)">8 × 6</text>
+ <text x="360" y="180" font-size="44" fill="#e0141e" transform="rotate(-4 360 134)">= 48</text>
+</g>
+<g fill="#0b0b0b"><path d="M440 28l6 14 14 6-14 6-6 14-6-14-14-6 14-6z"/><path d="M300 228l4 9 9 4-9 4-4 9-4-9-9-4 9-4z"/></g>
+</svg>

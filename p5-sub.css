@@ -1,0 +1,48 @@
+/* Red & black theme for the project and game-design pages of the game-menu version (loaded last). */
+:root{--bg:#0b0b0b;--text:#fff;--muted:#cfc9c1;--accent:#e0141e;--accent-2:#ff5a60;--line:#3a1a1c;--head:Anton,"Archivo Black",Impact,sans-serif;--sans:Inter,system-ui,sans-serif}
+body{background:#0b0b0b;color:#fff}
+body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:
+  radial-gradient(circle,rgba(224,20,30,.3) 1.6px,transparent 2px) 0 0/14px 14px,
+  repeating-linear-gradient(-62deg,transparent 0 220px,rgba(224,20,30,.12) 220px 238px,transparent 238px 420px);
+  -webkit-mask:linear-gradient(115deg,#000,transparent 60%);mask:linear-gradient(115deg,#000,transparent 60%)}
+body *{font-family:var(--sans)!important}
+h1,h2,h3,.brand-mark,.p5-head{font-family:var(--head)!important;font-weight:400!important;letter-spacing:.02em!important}
+h1{color:#fff;font-style:italic;text-transform:uppercase;line-height:1!important;text-shadow:5px 5px 0 #e0141e,10px 10px 0 #000}
+h1 em,h2 em{font-style:italic;color:#e0141e;text-shadow:5px 5px 0 #fff}
+h2{text-transform:uppercase}
+::selection{background:#e0141e;color:#fff}
+.noise,.cursor-glow{display:none}
+
+/* header */
+.site-header{height:70px;gap:20px;background:#0b0b0b;border-bottom:0;box-shadow:0 4px 0 #e0141e;-webkit-backdrop-filter:none;backdrop-filter:none}
+.brand{display:flex;align-items:center;gap:14px;margin-right:auto}
+.brand-mark{display:grid;place-items:center;width:44px;height:44px;background:#fff;color:#0b0b0b;font-size:22px;transform:rotate(-8deg);border:3px solid #0b0b0b;box-shadow:5px 5px 0 #e0141e}
+.brand-name{font:400 18px var(--head)!important;letter-spacing:.08em!important;white-space:nowrap}
+.site-header nav{gap:2px;text-transform:uppercase;color:#fff}
+.site-header nav a{padding:6px 12px;font:400 16px var(--head)!important;letter-spacing:.05em;clip-path:polygon(8% 0,100% 0,92% 100%,0 100%);transition:background .12s,transform .15s}
+.site-header nav a:hover{background:#e0141e;color:#fff;transform:skewX(-8deg) scale(1.08)}
+
+/* labels and links */
+.eyebrow,.page-type,.video-number,.detail-grid article>span,.deck-count,.gdd-body h2 span,.gdd-level h3 span{color:#e0141e!important;font-weight:700!important;letter-spacing:.14em!important}
+.back-link,.deck-back,.gdd-back{display:inline-block!important;padding:6px 16px!important;background:#fff!important;color:#0b0b0b!important;font:400 18px var(--head)!important;letter-spacing:.06em!important;clip-path:polygon(6% 0,100% 0,94% 100%,0 100%);transition:background .12s,color .12s}
+.back-link:hover,.deck-back:hover,.gdd-back:hover{background:#e0141e!important;color:#fff!important}
+.page-tech span,.tags span{border:0!important;background:#fff!important;color:#0b0b0b!important;font-weight:700!important;clip-path:polygon(6% 0,100% 0,94% 100%,0 100%)}
+
+/* panels become angular slabs */
+.video-card,.detail-grid article,.deck,.gdd-figure button,.gdd-toc,.gdd-level,.gdd-refs>div{border:3px solid #fff!important;background:#141414!important;box-shadow:8px 8px 0 #e0141e}
+.video-card:hover,.gdd-figure button:hover{transform:translate(-3px,-3px)!important;box-shadow:12px 12px 0 #e0141e}
+.detail-grid{gap:20px!important;background:none!important;border:0!important}
+.deck-bar{border-top:3px solid #fff!important}
+.deck-arrow{border:3px solid #fff!important;background:#0b0b0b!important;clip-path:polygon(8% 0,100% 0,92% 100%,0 100%)}
+.deck-arrow:hover:not(:disabled){background:#e0141e!important;color:#fff!important;border-color:#e0141e!important}
+.deck-thumb{border:2px solid #fff!important}
+.deck-thumb[aria-current]{border-color:#e0141e!important;box-shadow:0 0 0 3px #e0141e}
+.deck-full{color:#fff!important;font-weight:700!important}
+.project-page p,.gdd-body p,.deck-head>p{color:var(--muted)}
+.gdd-toc a[aria-current]{color:#fff!important;border-left-color:#e0141e!important}
+.gdd-body strong{color:#fff}
+.gdd-pitch{border-left-color:#e0141e!important}
+.gdd-table th{color:#e0141e!important}
+.gdd-zoom button:hover{border-color:#e0141e;color:#e0141e}
+footer{border-top:6px solid #e0141e;color:#cfc9c1}
+@media(max-width:850px){.brand-name{font-size:14px!important}.site-header nav{display:none}}

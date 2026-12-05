@@ -21,3 +21,16 @@ assets/images/youtube/*.jpg
 assets/images/projects/*.jpg
 assets/videos/zard.mp4
 assets/videos/last-laugh.mp4
+
+# Full-size originals for the section art (the site uses the p5-*.webp versions)
+assets/images/home/Builder.png
+assets/images/home/Dev1.png
+assets/images/home/Dev2.png
+assets/images/home/Mag1.png
+assets/images/home/Mag2.png
+assets/images/home/Tech1.png
+assets/images/home/Tech2.png
+assets/images/home/Tech3.png
+assets/images/home/Story1.png
+assets/images/home/story2.png
+assets/images/home/pratik_hero_perssona.png
